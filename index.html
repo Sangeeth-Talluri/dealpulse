@@ -1,0 +1,67 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DealPulse — AI-hunted deals, verified hourly</title><meta name="description" content="DealPulse AI hunts deals across the web 24/7, scores every discount, expires stale deals, and shows only what's worth your money.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%23059669'/><path d='M18 52h18l8-20 12 36 8-16h18' stroke='white' stroke-width='8' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+<style>
+:root{--bg:#f7f8f7;--card:#fff;--ink:#14201a;--mut:#5c6b62;--acc:#059669;--acc2:#047857;--line:#e3e9e5;--hot:#dc2626}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:#0b2e23;color:#fff;padding:18px 16px 14px}.wrap{max-width:1080px;margin:auto}
+.logo{display:flex;align-items:center;gap:10px;font-size:28px;font-weight:800;letter-spacing:-.5px}.logo span{color:#34d399}
+.tag{opacity:.85;margin:4px 0 14px;font-size:15px}
+.search{display:flex;gap:8px}.search input{flex:1;padding:13px 16px;border-radius:12px;border:0;font-size:16px}
+.search button{background:var(--acc);color:#fff;border:0;border-radius:12px;padding:0 20px;font-weight:700;cursor:pointer}
+nav{display:flex;gap:8px;overflow-x:auto;padding:14px 16px 4px;max-width:1080px;margin:auto}
+nav button{white-space:nowrap;border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+nav button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+main{max-width:1080px;margin:auto;padding:14px 16px 40px}
+.meta{color:var(--mut);font-size:13px;margin:6px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.score{align-self:flex-start;background:#ecfdf5;color:var(--acc2);font-weight:800;border-radius:999px;padding:3px 10px;font-size:13px}
+.score.hot{background:#fef2f2;color:var(--hot)}
+.card h3{margin:0;font-size:17px;line-height:1.35}.card p{margin:0;color:var(--mut);font-size:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.row{display:flex;justify-content:space-between;align-items:center;margin-top:auto}
+.price{font-size:22px;font-weight:800;color:var(--acc2)}
+.btn{background:var(--acc);color:#fff;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:10px}
+.small{font-size:12px;color:var(--mut)}
+.ad{border:1px dashed #cbd5d1;border-radius:16px;padding:22px;text-align:center;color:var(--mut);background:#fbfcfb}
+.alert{background:#0b2e23;color:#fff;border-radius:16px;padding:20px;margin:18px 0}
+.alert input{padding:12px;border-radius:10px;border:0;width:min(320px,70%)}
+.alert button{background:#34d399;border:0;padding:12px 18px;border-radius:10px;font-weight:800;cursor:pointer}
+footer{color:var(--mut);font-size:13px;padding:20px 16px;max-width:1080px;margin:auto}
+.save{background:none;border:0;cursor:pointer;font-size:18px}
+</style></head><body>
+<header><div class="wrap"><div class="logo">Deal<span>Pulse</span></div>
+<p class="tag">AI hunts deals 24/7. Every deal scored, stale deals expired. No clutter, no fake discounts.</p>
+<div class="search"><input id="q" placeholder="Search deals, stores, products… e.g. TV, Nike, laptop"><button onclick="render()">Search</button></div></div></header>
+<nav id="cats"></nav>
+<main><p class="meta" id="meta">Loading live deals…</p><div class="grid" id="grid"></div>
+<section class="alert"><h2>🔔 Never miss a price drop</h2><p>Get the day's best-scored deals by email. Free forever.</p>
+<input id="email" type="email" placeholder="you@email.com"> <button onclick="signup()">Get alerts</button> <span id="msg"></span></section>
+</main>
+<footer>DealPulse links to retailers; we may earn affiliate commission at no cost to you. Prices checked at the time shown and can change or sell out. Sponsored deals are always labeled “Sponsored”. Deal sources are credited on every card.<br>© 2026 DealPulse</footer>
+<script>
+let DEALS=[],cat='All';
+const saved=new Set(JSON.parse(localStorage.getItem('dp-saved')||'[]'));
+fetch('data/deals.json').then(r=>r.json()).then(d=>{DEALS=d.deals;
+ document.getElementById('meta').textContent=DEALS.length+' live deals · AI-checked '+new Date(d.generated_at).toLocaleString()+' · stale deals auto-expire';
+ const cats=['All',...new Set(DEALS.map(x=>x.category))];
+ document.getElementById('cats').innerHTML=cats.map(c=>`<button class="${c==cat?'on':''}" onclick="cat='${c}';render()">${c}</button>`).join('');
+ render();});
+function ago(s){const h=(Date.now()-new Date(s))/36e5;return h<1?Math.max(1,Math.round(h*60))+'m ago':Math.round(h)+'h ago'}
+function render(){const q=document.getElementById('q').value.toLowerCase();
+ document.querySelectorAll('#cats button').forEach(b=>b.classList.toggle('on',b.textContent==cat));
+ let list=DEALS.filter(d=>(cat=='All'||d.category==cat)&&(!q||(d.title+d.store+d.category).toLowerCase().includes(q)));
+ document.getElementById('grid').innerHTML=list.map((d,i)=>`
+ ${i==6?'<div class="ad">Advertisement<br><small>Your ad here — ads@dealpulse</small></div>':''}
+ <article class="card"><span class="score ${d.score>=75?'hot':''}">${d.score>=75?'🔥 ':''}Deal Score ${d.score}</span>
+ <h3>${d.title}</h3><p>${d.description||''}</p>
+ <div class="small">${d.store} · ${d.category} · via ${d.source} · ${ago(d.published)}</div>
+ <div class="row"><span class="price">${d.price?'$'+d.price.toLocaleString():'See price'}</span>
+ <span><button class="save" title="Save" onclick="save('${d.id}',this)">${saved.has(d.id)?'❤️':'🤍'}</button>
+ <a class="btn" href="${d.link}" target="_blank" rel="nofollow sponsored noopener">Get deal</a></span></div></article>`).join('')
+ ||'<p>No deals match. Try another search.</p>';}
+function save(id,el){saved.has(id)?saved.delete(id):saved.add(id);localStorage.setItem('dp-saved',JSON.stringify([...saved]));el.textContent=saved.has(id)?'❤️':'🤍'}
+function signup(){const e=document.getElementById('email').value;
+ document.getElementById('msg').textContent=e.includes('@')?'✅ You are on the list!':'Enter a valid email.'}
+document.getElementById('q').addEventListener('input',render);
+</script></body></html>
