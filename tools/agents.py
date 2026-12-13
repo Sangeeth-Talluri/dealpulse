@@ -45,13 +45,21 @@ def analytics(d):
 def health(d):
     return {"deals":len(d["deals"]),"generated_at":d.get("generated_at"),"verifier_flags":len(verifier(d)),
             "missing_links":sum(1 for x in d["deals"] if not x.get("link"))}
+def coverage(d):
+    from taxonomy import TAXONOMY, NAMED
+    cats=collections.Counter(x["category"] for x in d["deals"])
+    rows={name:cats.get(name,0) for name,*_ in TAXONOMY}
+    thin=[c for c,n in rows.items() if n<5]
+    return {"named":{c:rows.get(c,0) for c in NAMED},"all":rows,"thin_or_empty":thin,
+            "hunt_priority_next_run":sorted(rows,key=lambda c:rows[c])}
 def strategy(d):
     a=analytics(d); return (f"# Weekly strategy\nDeals live: {a['count']}; hot: {a['hot']}; avg score {a['avg_score']}.\n"
       f"Top categories: {a['categories']}. Grow: SEO roundups, alerts, social drafts. Monetize: affiliate, then ads at traffic. "
       "Human approval required for: spending, ad deals, social posting, email sending.")
 AGENTS={"verifier":lambda d:json.dumps(verifier(d)),"roundup":roundup,"seo":lambda d:json.dumps(seo(d),indent=1),
 "social":lambda d:"\n".join(social(d)),"newsletter":newsletter,"analytics":lambda d:json.dumps(analytics(d),indent=1),
-"health":lambda d:json.dumps(health(d),indent=1),"strategy":strategy}
+"health":lambda d:json.dumps(health(d),indent=1),"strategy":strategy,
+"coverage":lambda d:json.dumps(coverage(d),indent=1)}
 if __name__=="__main__":
     d=load(); name=sys.argv[1] if len(sys.argv)>1 else "health"
     out=AGENTS[name](d)

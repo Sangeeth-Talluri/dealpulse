@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          for a in verifier health roundup seo social newsletter analytics strategy; do python3 tools/agents.py $a > /dev/null; done
+          for a in verifier health coverage roundup seo social newsletter analytics strategy; do python3 tools/agents.py $a > /dev/null; done
       - run: |
           git config user.name "DealPulse Bot"; git config user.email "bot@dealpulse"
           git add data/agents; git diff --cached --quiet || git commit -m "Agents: refresh outputs" && git push
