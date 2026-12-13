@@ -1,0 +1,14 @@
+name: AI deal hunt
+on:
+  schedule: [{cron: "7 * * * *"}]
+  workflow_dispatch:
+permissions: {contents: write}
+jobs:
+  hunt:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/ingest.py
+      - run: |
+          git config user.name "DealPulse Bot"; git config user.email "bot@dealpulse"
+          git add data/deals.json; git diff --cached --quiet || git commit -m "AI hunt: refresh deals" && git push
