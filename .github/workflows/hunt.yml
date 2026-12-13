@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 tools/ingest.py
+      - run: python3 tools/ingest.py && python3 tools/build_pages.py
       - run: |
           git config user.name "DealPulse Bot"; git config user.email "bot@dealpulse"
-          git add data/deals.json; git diff --cached --quiet || git commit -m "AI hunt: refresh deals" && git push
+          git add data/deals.json data/price-history.json stores categories local; git diff --cached --quiet || git commit -m "AI hunt: refresh deals" && git push

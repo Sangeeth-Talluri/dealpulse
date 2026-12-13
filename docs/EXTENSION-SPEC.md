@@ -1,0 +1,2 @@
+# Browser extension spec (consent-first)
+Purpose: surface deals for products user already browses. Rules: explicit opt-in; history processed ON-DEVICE only; extract interest keywords locally; raw URLs/history never leave device; never sold; one-tap pause/delete; no minors profiling. Features: price-drop badge on retailer pages (compare our observed history), coupon auto-apply suggestions (labeled affiliate), For You sync via local profile export. Build after web traffic proves demand; Chrome Web Store review + privacy policy (privacy.html live).
