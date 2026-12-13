@@ -1,3 +1,3 @@
 # Weekly strategy
-Deals live: 95; hot: 5; avg score 57.3.
-Top categories: {'Fashion': 1, 'Gaming': 8, 'Tech': 23, 'More Deals': 54, 'Home': 5, 'Kids': 3, 'Travel': 1}. Grow: SEO roundups, alerts, social drafts. Monetize: affiliate, then ads at traffic. Human approval required for: spending, ad deals, social posting, email sending.
+Deals live: 501; hot: 44; avg score 56.3.
+Top categories: {'Clothes & Fashion': 37, 'Kids': 25, 'More Deals': 141, 'Electronics': 31, 'Beauty': 16, 'Gift Cards': 10, 'Washers & Dryers': 14, 'Gaming': 15, 'Tools & DIY': 19, 'Phones': 12, 'Home & Kitchen': 31, 'Laptops': 19, 'Accessories': 28, 'Pets': 4, 'TVs': 34, 'Printers': 21, 'Air Products': 9, 'Auto': 4, 'Refrigerators': 13, 'Local & Food': 2, 'Grocery': 9, 'Travel': 6, 'Health': 1}. Grow: SEO roundups, alerts, social drafts. Monetize: affiliate, then ads at traffic. Human approval required for: spending, ad deals, social posting, email sending.
