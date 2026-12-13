@@ -1,0 +1,15 @@
+Subject: Today's top DealPulse scores
+
+# Today's best deals (AI roundup, source-credited)
+- **adidas Men's Advantage Shoes (White/Green) $20 + Free S&H** — $20.0 at Ebay (score 78, via Slickdeals Frontpage) https://slickdeals.net/f/20518236-adidas-men-advantage-shoes-cloud-white-cloud-white-green-20-fs?utm_source=rss&utm_content=fp&utm_medium=RSS2
+- **Nintendo amiibo Figures: Super Mario Bros. Wonder Elephant Mario or Captain Toad $10 + Free S&H & More** — $10.0 at Best Buy (score 78, via Slickdeals Frontpage) https://slickdeals.net/f/20522265-nintendo-amiibo-super-mario-bros-metroid-from-7-99-free-store-pickup-at-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2
+- **55" TCL QM8CG SQD-Mini LED 4K 144Hz Google TV (2026) $700 + Free S&H** — $700.0 at See deal (score 75, via Slickdeals Frontpage) https://slickdeals.net/f/20515287-55-tcl-qm8cg-series-4k-144hz-uhd-hdr-sqd-mini-led-smart-google-tv-2026-699-99-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2
+- **Bambu Lab P2S AMS Combo 3D Printer (Gray) $650 + Free S&H** — $650.0 at Best Buy (score 75, via Slickdeals Frontpage) https://slickdeals.net/f/20521971-bambu-lab-p2s-ams-combo-3d-printer-650?utm_source=rss&utm_content=fp&utm_medium=RSS2
+- **Up to 60% off Select Outdoor Apparel  at Mountain Hardwear** — $None at See deal (score 75, via BensBargains) https://bensbargains.com/bargain/up-to-60-off-select-outdoor-apparel-1105283/#rss
+- **JolyDale 10' x 10' Double Roof Outdoor Gazebo w/ Netting & Curtains (Gray) $143 + Free S&H** — $143.0 at Wayfair (score 70, via Slickdeals Frontpage) https://slickdeals.net/f/20520501-jolydale-10-x-10-double-roof-outdoor-gazebo-w-netting-curtains-gray-142-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2
+- **Prime: 12L HINTON Stainless Steel Dog Water Fountain w/ 4-Stage Filtration $31.25 + Free S&H** — $31.25 at Amazon (score 70, via Slickdeals Frontpage) https://slickdeals.net/f/20477619-prime-12l-hinton-stainless-steel-dog-water-fountain-w-4-stage-filtration-large-dogs-31-25-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2
+- **eufy C31 1080p Wired Security Cam w/ 360° Coverage, Pan & Tilt (2 Colors) $40 & More + Free S&H** — $40.0 at Amazon (score 70, via Slickdeals Frontpage) https://slickdeals.net/f/20493378-39-99-eufy-c31-1080p-wired-security-cam-w-360-coverage-pan-tilt-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2
+- **25000mAh Baseus 145W Laptop Power Bank w/ Built-In USB-C Cables & Display $44.30 + Free S&H** — $44.3 at Amazon (score 70, via Slickdeals Frontpage) https://slickdeals.net/f/20501586-25000mah-baseus-145w-laptop-power-bank-w-built-in-dual-usb-c-cables-digital-display-black-44-29-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2
+- **RYOBI ONE+ 18V Cordless Compact Glue Gun Kit w/ 1.5 Ah Battery & Charger $39.95 + Free S&H** — $39.95 at Home Depot (score 70, via Slickdeals Frontpage) https://slickdeals.net/f/20522280-ryobi-one-18v-cordless-compact-glue-gun-kit-w-1-5-ah-battery-charger-39-95-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2
+
+Prices checked at source time; can change.

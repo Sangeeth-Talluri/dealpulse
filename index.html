@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DealPulse — AI-hunted deals, verified hourly</title><meta name="description" content="DealPulse AI hunts deals across the web 24/7, scores every discount, expires stale deals, and shows only what's worth your money.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%23059669'/><path d='M18 52h18l8-20 12 36 8-16h18' stroke='white' stroke-width='8' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#059669"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%23059669'/><path d='M18 52h18l8-20 12 36 8-16h18' stroke='white' stroke-width='8' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
 <style>
 :root{--bg:#f7f8f7;--card:#fff;--ink:#14201a;--mut:#5c6b62;--acc:#059669;--acc2:#047857;--line:#e3e9e5;--hot:#dc2626}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
@@ -29,12 +29,12 @@ main{max-width:1080px;margin:auto;padding:14px 16px 40px}
 .alert button{background:#34d399;border:0;padding:12px 18px;border-radius:10px;font-weight:800;cursor:pointer}
 footer{color:var(--mut);font-size:13px;padding:20px 16px;max-width:1080px;margin:auto}
 .save{background:none;border:0;cursor:pointer;font-size:18px}
-</style></head><body>
+.bottomnav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:10px;z-index:9}.bottomnav button{background:none;border:0;font-weight:700;cursor:pointer}body{padding-bottom:56px}</style></head><body>
 <header><div class="wrap"><div class="logo">Deal<span>Pulse</span></div>
 <p class="tag">AI hunts deals 24/7. Every deal scored, stale deals expired. No clutter, no fake discounts.</p>
 <div class="search"><input id="q" placeholder="Search deals, stores, products… e.g. TV, Nike, laptop"><button onclick="render()">Search</button></div></div></header>
 <nav id="cats"></nav>
-<main><p class="meta" id="meta">Loading live deals…</p><div class="grid" id="grid"></div>
+<main><section id="foryou"></section><p class="meta" id="meta">Loading live deals…</p><div class="grid" id="grid"></div>
 <section class="alert"><h2>🔔 Never miss a price drop</h2><p>Get the day's best-scored deals by email. Free forever.</p>
 <input id="email" type="email" placeholder="you@email.com"> <button onclick="signup()">Get alerts</button> <span id="msg"></span></section>
 </main>
@@ -64,4 +64,8 @@ function save(id,el){saved.has(id)?saved.delete(id):saved.add(id);localStorage.s
 function signup(){const e=document.getElementById('email').value;
  document.getElementById('msg').textContent=e.includes('@')?'✅ You are on the list!':'Enter a valid email.'}
 document.getElementById('q').addEventListener('input',render);
+</script><nav class="bottomnav"><button onclick="cat='All';render();scrollTo(0,0)">🏠 Home</button><button onclick="document.getElementById('q').focus()">🔍 Search</button><button onclick="showSaved()">❤️ Saved</button><button onclick="document.querySelector('.alert').scrollIntoView()">🔔 Alerts</button></nav>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
+function showSaved(){const l=DEALS.filter(d=>saved.has(d.id));document.getElementById('grid').innerHTML=l.length?l.map(d=>'<article class="card"><h3>'+d.title+'</h3><div class="row"><span class="price">$'+d.price+'</span><a class="btn" href="'+d.link+'" target="_blank" rel="nofollow sponsored noopener">Get deal</a></div></article>').join(''):'<p>No saved deals yet. Tap 🤍 on any deal.</p>'}
+const favCats=JSON.parse(localStorage.getItem('dp-cats')||'[]');
 </script></body></html>
