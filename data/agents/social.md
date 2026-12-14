@@ -1,5 +1,5 @@
+🔥 Deal Score 99: Over 70% Off Linens & Hutch + Free Shipping | Team Fave Bedding from $23 Shipped — $23.0 at See deal (via Hip2Save) https://hip2save.com/deals/linens-and-hutch-coupon-code/ #deals
+🔥 Deal Score 99: Up to 85% Off GAP Factory Clearance = Styles from $2! — $2.0 at Gap (via Hip2Save) https://hip2save.com/deals/gap-factory-promo-code/ #deals
 🔥 Deal Score 99: Today Only: EXTRA 50% Off adidas + Free Shipping (Running Shoes Just $20 Shipped!) — $20.0 at Ebay (via Hip2Save) https://hip2save.com/deals/adidas-ebay/ #deals
-🔥 Deal Score 99: EXTRA 65% Off GAP Factory Clearance – Clothing from $2! — $2.0 at Gap (via Hip2Save) https://hip2save.com/deals/gap-factory-promo-code/ #deals
-🔥 Deal Score 95: Crocs Clearance Sale: Extra 50% Off + Free S&H on $40 — $40.0 at See deal (via Slickdeals Frontpage) https://slickdeals.net/f/20523528-extra-50-off-crocs-holiday-sale?utm_source=rss&utm_content=fp&utm_medium=RSS2 #deals
-🔥 Deal Score 95: Up to 60% Off Stanley Drinkware on Lowes.com + Free Shipping — $None at See deal (via Hip2Save) https://hip2save.com/deals/lowes-drinkware/ #deals
-🔥 Deal Score 93: Pearl eRoadshow ERS1000 5-Piece Mesh Electronic Drum Set w/ Throne & Headphones: $199.99 + Free Shipping w/ Prime (47% Off) — $199.99 at Amazon (via Slickdeals search: Electronics) https://slickdeals.net/f/20524920-pearl-eroadshow-ers1000-5-piece-mesh-electronic-drum-set-w-throne-amp-headphones-199-99-free-shipping-w-prime-47-off?utm_source=rss&utm_content=def&utm_medium=RSS2 #deals
+🔥 Deal Score 99: Up to 85% Off Kohl’s Clearance | Clothing, Shoes, Jewelry, & More from $1.87 — $1.87 at See deal (via Hip2Save) https://hip2save.com/deals/kohls-clearance/ #deals
+🔥 Deal Score 95: EXTRA 70% Off J.Crew Factory Clearance + Stacking Coupons = Clothing from 8¢! — $None at See deal (via Hip2Save) https://hip2save.com/deals/j-crew-factory/ #deals
