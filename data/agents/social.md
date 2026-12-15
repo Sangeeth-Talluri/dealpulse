@@ -1,5 +1,5 @@
-🔥 Deal Score 99: Up to 70% Off Walmart Kids Shoe Clearance | Cute Styles from $5 — $5.0 at Walmart (via Hip2Save) https://hip2save.com/deals/walmart-kids-shoes/ #deals
+🔥 Deal Score 99: Up to 75% Off Old Navy Clearance | Styles from $2.47 (Reg. $10) — $2.47 at Old Navy (via Hip2Save) https://hip2save.com/deals/old-navy-clearance/ #deals
 🔥 Deal Score 99: Extra 65% Off Select Gap Factory: Women's Modern Ribbed Crewneck T-Shirt (Bainbridge Blue) $3.50 & More + Free Shipping $50+ — $3.5 at Gap (via Slickdeals search: Clothes & Fashion) https://slickdeals.net/f/20530818-extra-65-off-select-gap-factory-women-s-modern-ribbed-crewneck-t-shirt-bainbridge-blue-3-50-more-free-shipping-50?utm_source=rss&utm_content=def&utm_medium=RSS2 #deals
-🔥 Deal Score 95: Score an Extra 50% Off Crocs Clearance (Today Only!) — $None at See deal (via Hip2Save) https://hip2save.com/deals/crocs-on-sale/ #deals
-🔥 Deal Score 95: Up to 70% Off Heated Vests & Hoodies on Amazon + FREE Shipping — $None at Amazon (via Hip2Save) https://hip2save.com/deals/heated-vest-amazon/ #deals
-🔥 Deal Score 94: Up to 65% Off Kendra Scott Jewelry + FREE Shipping (Selling Out Fast!) — $None at See deal (via Hip2Save) https://hip2save.com/deals/kendra-scott-jewelry/ #deals
+🔥 Deal Score 95: Last Chance: EXTRA 70% Off J.Crew Factory Clearance + Stacking Coupon = Clothing from 10¢! — $None at See deal (via Hip2Save) https://hip2save.com/deals/j-crew-factory/ #deals
+🔥 Deal Score 92: Up to 55% Off Sony Headphones + Free Shipping | Great Gifts Start from $34 Shipped — $34.0 at See deal (via Hip2Save) https://hip2save.com/deals/sony-headphones/ #deals
+🔥 Deal Score 92: Score an Extra 50% Off Crocs Clearance (Today Only!) — $None at See deal (via Hip2Save) https://hip2save.com/deals/crocs-on-sale/ #deals
