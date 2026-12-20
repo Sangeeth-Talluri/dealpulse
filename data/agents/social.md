@@ -1,5 +1,5 @@
 🔥 Deal Score 99: 50% Off CVS Custom Photo Drinkware w/ Free Same-Day Pickup | Gift Ideas from $8.99 — $8.99 at Cvs (via Hip2Save) https://hip2save.com/deals/cvs-photo-drinkware/ #deals
+🔥 Deal Score 95: BOGO 50% Off Baby Christmas Tumblers at Target — $None at Target (via Hip2Save) https://hip2save.com/deals/infantino-my-first-tumbler/ #deals
 🔥 Deal Score 95: BOGO 50% Off Target Beauty Sets (Last-Minute Gift Idea!) — $None at Target (via Hip2Save) https://hip2save.com/deals/target-beauty-gift-sets/ #deals
 🔥 Deal Score 95: Up to 80% Off National Tree Company Christmas Trees on Amazon + FREE Shipping — $None at Amazon (via Hip2Save) https://hip2save.com/deals/amazon-christmas-trees/ #deals
-🔥 Deal Score 95: Target’s Clearance Event is Live | Up to 50% Off Clothing, Home Decor, Toys & More — $None at Target (via Hip2Save) https://hip2save.com/deals/target-clearance/ #deals
-🔥 Deal Score 94: 60% Off Walgreens Wall Decor w/ Free Same-Day Pickup — $None at Lg (via Hip2Save) https://hip2save.com/deals/walgreens-com-photo/ #deals
+🔥 Deal Score 94: Target’s Clearance Event is Live | Up to 50% Off Clothing, Home Decor, Toys & More — $None at Target (via Hip2Save) https://hip2save.com/deals/target-clearance/ #deals
