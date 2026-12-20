@@ -1,5 +1,5 @@
-🔥 Deal Score 95: 60% Off Walgreens Wall Decor w/ Free Same-Day Pickup — $None at Lg (via Hip2Save) https://hip2save.com/deals/walgreens-com-photo/ #deals
-🔥 Deal Score 93: *HOT* Up to 85% Off Lowe’s Christmas Clearance! — $None at See deal (via Hip2Save) https://hip2save.com/deals/lowes-holiday-clearance/ #deals
-🔥 Deal Score 93: Samsung Galaxy Tab S9 Series S Pen (Black, US Version) - $28.77 (52% Off) + Free Shipping w/ Prime — $28.77 at Amazon (via Slickdeals search: Phones) https://slickdeals.net/f/20561133-samsung-galaxy-tab-s9-series-s-pen-black-us-version-28-77-52-off-free-shipping-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2 #deals
-🔥 Deal Score 83: Extra 65% Off Select Gap Factory: Women's Modern Ribbed Crewneck T-Shirt (Bainbridge Blue) $3.50 & More + Free Shipping $50+ — $3.5 at Gap (via Slickdeals search: Clothes & Fashion) https://slickdeals.net/f/20530818-extra-65-off-select-gap-factory-women-s-modern-ribbed-crewneck-t-shirt-bainbridge-blue-3-50-more-free-shipping-50?utm_source=rss&utm_content=def&utm_medium=RSS2 #deals
-🔥 Deal Score 81: Anthropologie Extra 50% Off Sale – Holiday Finds From $6.47 That’ll Still Arrive by Christmas! — $6.47 at See deal (via Hip2Save) https://hip2save.com/deals/anthropologie-sale/ #deals
+🔥 Deal Score 99: 50% Off CVS Custom Photo Drinkware w/ Free Same-Day Pickup | Gift Ideas from $8.99 — $8.99 at Cvs (via Hip2Save) https://hip2save.com/deals/cvs-photo-drinkware/ #deals
+🔥 Deal Score 95: BOGO 50% Off Target Beauty Sets (Last-Minute Gift Idea!) — $None at Target (via Hip2Save) https://hip2save.com/deals/target-beauty-gift-sets/ #deals
+🔥 Deal Score 95: Up to 80% Off National Tree Company Christmas Trees on Amazon + FREE Shipping — $None at Amazon (via Hip2Save) https://hip2save.com/deals/amazon-christmas-trees/ #deals
+🔥 Deal Score 95: Target’s Clearance Event is Live | Up to 50% Off Clothing, Home Decor, Toys & More — $None at Target (via Hip2Save) https://hip2save.com/deals/target-clearance/ #deals
+🔥 Deal Score 94: 60% Off Walgreens Wall Decor w/ Free Same-Day Pickup — $None at Lg (via Hip2Save) https://hip2save.com/deals/walgreens-com-photo/ #deals
