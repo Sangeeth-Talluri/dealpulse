@@ -1,5 +1,5 @@
 🔥 Deal Score 99: 50% Off CVS Custom Photo Drinkware w/ Free Same-Day Pickup | Gift Ideas from $8.99 — $8.99 at Cvs (via Hip2Save) https://hip2save.com/deals/cvs-photo-drinkware/ #deals
-🔥 Deal Score 95: 60% Off Walgreens Wall Decor w/ Free Same-Day Pickup — $None at Lg (via Hip2Save) https://hip2save.com/deals/walgreens-com-photo/ #deals
-🔥 Deal Score 95: Target’s Clearance Event is Live | Up to 50% Off Clothing, Home Decor, Toys & More — $None at Target (via Hip2Save) https://hip2save.com/deals/target-clearance/ #deals
-🔥 Deal Score 95: Up to 80% Off National Tree Company Christmas Trees on Amazon + FREE Shipping — $None at Amazon (via Hip2Save) https://hip2save.com/deals/amazon-christmas-trees/ #deals
-🔥 Deal Score 94: *HOT* Up to 85% Off Lowe’s Christmas Clearance! — $None at See deal (via Hip2Save) https://hip2save.com/deals/lowes-holiday-clearance/ #deals
+🔥 Deal Score 95: Up to 70% off Clearance  at Mens Wearhouse — $None at See deal (via BensBargains) https://bensbargains.com/bargain/up-to-70-off-clearance-1107317/#rss #deals
+🔥 Deal Score 95: New Target Clearance Finds: Up to 50% Off Clothing, Home Decor, Toys & More! — $None at Target (via Hip2Save) https://hip2save.com/deals/target-clearance/ #deals
+🔥 Deal Score 95: Up to 70% Off: Men's Wearhouse Big Deal Clearance — $None at See deal (via Slickdeals search: Clothes & Fashion) https://slickdeals.net/f/20568834-up-to-70-off-men-s-wearhouse-big-deal-clearance?utm_source=rss&utm_content=def&utm_medium=RSS2 #deals
+🔥 Deal Score 93: 60% Off Walgreens Wall Decor w/ Free Same-Day Pickup — $None at Lg (via Hip2Save) https://hip2save.com/deals/walgreens-com-photo/ #deals
