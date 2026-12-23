@@ -1,5 +1,5 @@
-🔥 Deal Score 99: CVS: Buy One, Get One 50% Off Holiday Mini Beauty Product Gift Sets (Various) from 2 for $15 + Free Pickup — $15.0 at Cvs (via Slickdeals Frontpage) https://slickdeals.net/f/20568945-cvs-buy-one-get-one-50-off-holiday-mini-beauty-product-gift-sets-various-from-2-for-15-free-pickup?utm_source=rss&utm_content=fp&utm_medium=RSS2 #deals
-🔥 Deal Score 97: EXTRA 40% Off Kohl’s Clearance = Clothing, Shoes, Jewelry, & More from $1.87 — $1.87 at See deal (via Hip2Save) https://hip2save.com/deals/kohls-clearance/ #deals
-🔥 Deal Score 95: Up to 75% Off SPANX End Of Season Sale + FREE Shipping — $None at See deal (via Hip2Save) https://hip2save.com/deals/spanx-sale/ #deals
+🔥 Deal Score 98: EXTRA 40% Off Kohl’s Clearance = Clothing, Shoes, Jewelry, & More from $1.87 — $1.87 at See deal (via Hip2Save) https://hip2save.com/deals/kohls-clearance/ #deals
+🔥 Deal Score 95: Men's Wearhouse Big Deal Clearance Sale: Up to 70% Off + Free S&H — $None at See deal (via Slickdeals Frontpage) https://slickdeals.net/f/20568834-men-s-wearhouse-big-deal-clearance-sale-up-to-70-off-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2 #deals
+🔥 Deal Score 95: *RARE* Up to 50% Off OOFOS Shoes & Sandals + FREE Shipping — $None at See deal (via Hip2Save) https://hip2save.com/deals/oofos/ #deals
 🔥 Deal Score 95: Up to 55% Off UGG Slippers & Boots + Free Shipping — $None at See deal (via Hip2Save) https://hip2save.com/deals/ugg-boots/ #deals
-🔥 Deal Score 95: Up to 50% Off Beauty Products + FREE Shipping for Prime Members — $None at Woot (via Hip2Save) https://hip2save.com/deals/woot-beauty-sale/ #deals
+🔥 Deal Score 95: Up to 75% Off SPANX End Of Season Sale + FREE Shipping — $None at See deal (via Hip2Save) https://hip2save.com/deals/spanx-sale/ #deals

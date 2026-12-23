@@ -1,50 +1,49 @@
 {
- "count": 492,
+ "count": 464,
  "categories": {
-  "Beauty": 8,
-  "Clothes & Fashion": 51,
-  "More Deals": 153,
+  "Clothes & Fashion": 41,
+  "More Deals": 152,
+  "Beauty": 7,
   "TVs": 24,
-  "Kids": 19,
-  "Home & Kitchen": 32,
-  "Washers & Dryers": 14,
-  "Electronics": 37,
-  "Accessories": 28,
-  "Gift Cards": 8,
-  "Refrigerators": 16,
-  "Phones": 11,
-  "Tools & DIY": 14,
-  "Laptops": 24,
-  "Printers": 20,
-  "Pets": 5,
-  "Air Products": 6,
-  "Grocery": 5,
+  "Kids": 16,
+  "Phones": 15,
+  "Refrigerators": 17,
+  "Gift Cards": 10,
   "Auto": 1,
-  "Gaming": 9,
-  "Travel": 4,
-  "Health": 2,
-  "Local & Food": 1
+  "Tools & DIY": 20,
+  "Electronics": 32,
+  "Accessories": 30,
+  "Washers & Dryers": 12,
+  "Home & Kitchen": 25,
+  "Gaming": 3,
+  "Printers": 19,
+  "Laptops": 18,
+  "Pets": 4,
+  "Grocery": 7,
+  "Health": 3,
+  "Air Products": 7,
+  "Travel": 1
  },
  "top_stores": [
   [
    "Amazon",
-   180
+   205
   ],
   [
    "See deal",
-   110
+   109
   ],
   [
    "Walmart",
-   35
+   29
   ],
   [
    "Shark",
    22
   ],
   [
-   "Ebay",
-   19
+   "Woot",
+   14
   ]
  ],
  "avg_score": 57.7,
