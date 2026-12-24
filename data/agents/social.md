@@ -1,5 +1,5 @@
-🔥 Deal Score 95: Select Locations: Amazon Fresh: Select Healthcare Products & More 80% Off + Free Delivery on $100+ — $100.0 at Amazon (via Slickdeals Frontpage) https://slickdeals.net/f/20571684-amazon-fresh-80-off-at-checkout-50-off-and-20-on-health-beauty-supplements-pet-etc?utm_source=rss&utm_content=fp&utm_medium=RSS2 #deals
-🔥 Deal Score 95: Up to 55% Off Novilla Mattresses + Free Shipping — $None at See deal (via Hip2Save) https://hip2save.com/deals/novilla-promo-code/ #deals
-🔥 Deal Score 95: Up to 75% Off Dick’s Sporting Goods Clearance | Nike, Free People, Under Armour & More — $None at Nike (via Hip2Save) https://hip2save.com/deals/dicks-sporting-goods-clearance/ #deals
+🔥 Deal Score 94: RUN! 75% Off Home Depot Christmas Decor & FREE Delivery — $None at Home Depot (via Hip2Save) https://hip2save.com/deals/home-depot-christmas-decorations/ #deals
 🔥 Deal Score 94: Up to 60% Off lululemon Bags + FREE Shipping — $None at See deal (via Hip2Save) https://hip2save.com/deals/lululemon-bags/ #deals
-🔥 Deal Score 94: Up to 50% Off lululemon Shoes + Free Shipping = Styles from $29 Shipped — $29.0 at See deal (via Hip2Save) https://hip2save.com/deals/lululemon-shoes/ #deals
+🔥 Deal Score 93: Up to 55% Off Novilla Mattresses + Free Shipping — $None at See deal (via Hip2Save) https://hip2save.com/deals/novilla-promo-code/ #deals
+🔥 Deal Score 93: Up to 75% Off Dick’s Sporting Goods Clearance | Nike, Free People, Under Armour & More — $None at Nike (via Hip2Save) https://hip2save.com/deals/dicks-sporting-goods-clearance/ #deals
+🔥 Deal Score 92: Up to 50% Off lululemon Shoes + Free Shipping = Styles from $29 Shipped — $29.0 at See deal (via Hip2Save) https://hip2save.com/deals/lululemon-shoes/ #deals
