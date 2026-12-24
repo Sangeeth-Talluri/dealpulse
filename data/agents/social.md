@@ -1,5 +1,5 @@
-🔥 Deal Score 94: RUN! 75% Off Home Depot Christmas Decor & FREE Delivery — $None at Home Depot (via Hip2Save) https://hip2save.com/deals/home-depot-christmas-decorations/ #deals
-🔥 Deal Score 94: Up to 60% Off lululemon Bags + FREE Shipping — $None at See deal (via Hip2Save) https://hip2save.com/deals/lululemon-bags/ #deals
-🔥 Deal Score 93: Up to 55% Off Novilla Mattresses + Free Shipping — $None at See deal (via Hip2Save) https://hip2save.com/deals/novilla-promo-code/ #deals
-🔥 Deal Score 93: Up to 75% Off Dick’s Sporting Goods Clearance | Nike, Free People, Under Armour & More — $None at Nike (via Hip2Save) https://hip2save.com/deals/dicks-sporting-goods-clearance/ #deals
-🔥 Deal Score 92: Up to 50% Off lululemon Shoes + Free Shipping = Styles from $29 Shipped — $29.0 at See deal (via Hip2Save) https://hip2save.com/deals/lululemon-shoes/ #deals
+🔥 Deal Score 99: HOT! Up to 80% Off Madewell Sale + Free Shipping (Styles from $8.99 Shipped) — $8.99 at See deal (via Hip2Save) https://hip2save.com/deals/madewell-clothing/ #deals
+🔥 Deal Score 99: Up to 85% Off JCPenney Clearance = Clothing from $3.59! — $3.59 at See deal (via Hip2Save) https://hip2save.com/deals/jcpenney-clearance/ #deals
+🔥 Deal Score 95: Today ONLY: Up to 60% Off Home Depot Christmas Decor + FREE Delivery — $None at Home Depot (via Hip2Save) https://hip2save.com/deals/home-depot-christmas-decorations/ #deals
+🔥 Deal Score 95: Yankee Candle Semi-Annual Clearance Sale | Up to 75% Off Candles, Gift Sets & More — $None at See deal (via Hip2Save) https://hip2save.com/deals/yankee-candle-semi-annual-sale/ #deals
+🔥 Deal Score 95: *HOT* 75% Off Christmas Clearance on Lowes.com — $None at See deal (via Hip2Save) https://hip2save.com/deals/lowes-holiday-clearance/ #deals
