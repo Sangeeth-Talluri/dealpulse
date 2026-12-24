@@ -1,5 +1,5 @@
-🔥 Deal Score 99: 50% Off Select Toys: 5-Pk Monster Jam Minis $5.25, NERF Elite 2.0 Tetrad QS 4 $6 & Many More + Free Pickup — $5.25 at Target (via Slickdeals Frontpage) https://slickdeals.net/f/20568669-nerf-elite-2-0-tetrad-qs-4-toy-blaster-5-99-more-free-store-pickup-at-target-or-fs-35?utm_source=rss&utm_content=fp&utm_medium=RSS2 #deals
+🔥 Deal Score 95: Select Locations: Amazon Fresh: Select Healthcare Products & More 80% Off + Free Delivery on $100+ — $100.0 at Amazon (via Slickdeals Frontpage) https://slickdeals.net/f/20571684-amazon-fresh-80-off-at-checkout-50-off-and-20-on-health-beauty-supplements-pet-etc?utm_source=rss&utm_content=fp&utm_medium=RSS2 #deals
+🔥 Deal Score 95: Up to 55% Off Novilla Mattresses + Free Shipping — $None at See deal (via Hip2Save) https://hip2save.com/deals/novilla-promo-code/ #deals
 🔥 Deal Score 95: Up to 75% Off Dick’s Sporting Goods Clearance | Nike, Free People, Under Armour & More — $None at Nike (via Hip2Save) https://hip2save.com/deals/dicks-sporting-goods-clearance/ #deals
-🔥 Deal Score 95: Up to 60% Off lululemon Bags + FREE Shipping — $None at See deal (via Hip2Save) https://hip2save.com/deals/lululemon-bags/ #deals
+🔥 Deal Score 94: Up to 60% Off lululemon Bags + FREE Shipping — $None at See deal (via Hip2Save) https://hip2save.com/deals/lululemon-bags/ #deals
 🔥 Deal Score 94: Up to 50% Off lululemon Shoes + Free Shipping = Styles from $29 Shipped — $29.0 at See deal (via Hip2Save) https://hip2save.com/deals/lululemon-shoes/ #deals
-🔥 Deal Score 94: Up to 55% Off Novilla Mattresses + Free Shipping — $None at See deal (via Hip2Save) https://hip2save.com/deals/novilla-promo-code/ #deals
