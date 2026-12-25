@@ -1,6 +1,6 @@
 {
- "deals": 488,
- "generated_at": "2026-12-25T13:34:36.348940+00:00",
- "verifier_flags": 166,
+ "deals": 478,
+ "generated_at": "2026-12-25T19:45:04.907602+00:00",
+ "verifier_flags": 164,
  "missing_links": 0
 }
