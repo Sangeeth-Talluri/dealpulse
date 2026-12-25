@@ -1,5 +1,5 @@
 🔥 Deal Score 99: HOT! Up to 80% Off Madewell Sale + Free Shipping (Styles from $8.99 Shipped) — $8.99 at See deal (via Hip2Save) https://hip2save.com/deals/madewell-clothing/ #deals
 🔥 Deal Score 99: Up to 85% Off JCPenney Clearance = Clothing from $3.59! — $3.59 at See deal (via Hip2Save) https://hip2save.com/deals/jcpenney-clearance/ #deals
-🔥 Deal Score 95: Today ONLY: Up to 60% Off Home Depot Christmas Decor + FREE Delivery — $None at Home Depot (via Hip2Save) https://hip2save.com/deals/home-depot-christmas-decorations/ #deals
+🔥 Deal Score 95: Merrell Sale: Select Shoes & Apparel Up to 50% Off + Free S&H $75+ — $75.0 at See deal (via Slickdeals Frontpage) https://slickdeals.net/f/20582583-up-to-50-off-merrell-end-of-season-sale?utm_source=rss&utm_content=fp&utm_medium=RSS2 #deals
+🔥 Deal Score 95: Today ONLY: BOGO 50% Off Hair Accessories on Target.com — $None at Target (via Hip2Save) https://hip2save.com/deals/target-daily-deals/ #deals
 🔥 Deal Score 95: Yankee Candle Semi-Annual Clearance Sale | Up to 75% Off Candles, Gift Sets & More — $None at See deal (via Hip2Save) https://hip2save.com/deals/yankee-candle-semi-annual-sale/ #deals
-🔥 Deal Score 95: *HOT* 75% Off Christmas Clearance on Lowes.com — $None at See deal (via Hip2Save) https://hip2save.com/deals/lowes-holiday-clearance/ #deals
