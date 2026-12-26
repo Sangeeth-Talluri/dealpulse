@@ -1,5 +1,5 @@
-🔥 Deal Score 96: HOT! Up to 80% Off Madewell Sale + Free Shipping (Styles from $8.99 Shipped) — $8.99 at See deal (via Hip2Save) https://hip2save.com/deals/madewell-clothing/ #deals
-🔥 Deal Score 96: Up to 85% Off JCPenney Clearance = Clothing from $3.59! — $3.59 at See deal (via Hip2Save) https://hip2save.com/deals/jcpenney-clearance/ #deals
-🔥 Deal Score 91: Up to 70% Off + Extra 15% Off: Men's Wearhouse Big Deal Clearance — $None at See deal (via Slickdeals search: Clothes & Fashion) https://slickdeals.net/f/20586582-up-to-70-off-extra-15-off-men-s-wearhouse-big-deal-clearance?utm_source=rss&utm_content=def&utm_medium=RSS2 #deals
-🔥 Deal Score 89: *HOT* 75% Off Christmas Clearance on Lowes.com — $None at See deal (via Hip2Save) https://hip2save.com/deals/lowes-holiday-clearance/ #deals
-🔥 Deal Score 89: Yankee Candle Semi-Annual Clearance Sale | Up to 75% Off Candles, Gift Sets & More — $None at See deal (via Hip2Save) https://hip2save.com/deals/yankee-candle-semi-annual-sale/ #deals
+🔥 Deal Score 99: Up to 65% Off Kohls Christmas Clearance | Stockings, Decor, Ornaments & More Under $5 — $5.0 at See deal (via Hip2Save) https://hip2save.com/deals/kohls-christmas-clearance/ #deals
+🔥 Deal Score 95: Target Clearance Event | Up to 50% Off Accessories, Apparel, Decor & More — $None at Target (via Hip2Save) https://hip2save.com/deals/target-clearance/ #deals
+🔥 Deal Score 95: Walgreens Christmas Clearance | Up to 70% Off Candy, Decor, Beauty & More — $None at Lg (via Hip2Save) https://hip2save.com/deals/walgreens-christmas-clearance/ #deals
+🔥 Deal Score 95: HURRY! Up to 65% Off lululemon Pants + Free Shipping — $None at See deal (via Hip2Save) https://hip2save.com/deals/lululemon-pants/ #deals
+🔥 Deal Score 95: Walmart Christmas Clearance | 50% Off Gift Wrap, Decor & More — $None at Walmart (via Hip2Save) https://hip2save.com/deals/walmart-christmas-clearance/ #deals
