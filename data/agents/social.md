@@ -1,5 +1,5 @@
-🔥 Deal Score 99: Up to 65% Off Kohls Christmas Clearance | Stockings, Decor, Ornaments & More Under $5 — $5.0 at See deal (via Hip2Save) https://hip2save.com/deals/kohls-christmas-clearance/ #deals
-🔥 Deal Score 95: L.L. Bean Sale on Apparel, Footwear and More up to 50% Off + Free S&H on $75+ — $75.0 at See deal (via Slickdeals Frontpage) https://slickdeals.net/f/20592597-l-l-bean-our-biggest-sale-ever-up-to-50-off?utm_source=rss&utm_content=fp&utm_medium=RSS2 #deals
-🔥 Deal Score 95: Walmart Christmas Clearance | 50% Off Gift Wrap, Decor & More — $None at Walmart (via Hip2Save) https://hip2save.com/deals/walmart-christmas-clearance/ #deals
-🔥 Deal Score 94: HURRY! Up to 65% Off lululemon Pants + Free Shipping — $None at See deal (via Hip2Save) https://hip2save.com/deals/lululemon-pants/ #deals
-🔥 Deal Score 93: *HOT* Up to 80% Off Macy’s Toys + BOGO Free Sale — $None at See deal (via Hip2Save) https://hip2save.com/deals/macys-toys/ #deals
+🔥 Deal Score 95: Life is Good Flash Sale: Up to 50% Off + Extra 20% Off + Free S&H on $35+ — $35.0 at See deal (via Slickdeals Frontpage) https://slickdeals.net/f/20590449-life-is-good-flash-sale-up-to-50-off-extra-20-off-free-s-h-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2 #deals
+🔥 Deal Score 95: Walmart Christmas Clearance | 50% Off Candles, Decor, Beauty & More — $None at Walmart (via Hip2Save) https://hip2save.com/deals/walmart-christmas-clearance/ #deals
+🔥 Deal Score 95: Up to 75% Off Michaels Christmas Clearance | Crafts, Decor & More from 40¢ — $None at See deal (via Hip2Save) https://hip2save.com/deals/michaels-clearance/ #deals
+🔥 Deal Score 95: Up to 80% Off The Container Store Clearance (Hurry, Items Selling Fast!) — $None at See deal (via Hip2Save) https://hip2save.com/deals/the-container-store-clearance/ #deals
+🔥 Deal Score 95: Up to 75% Off Lowe’s Christmas Clearance | Prices from 99¢ — $None at See deal (via Hip2Save) https://hip2save.com/deals/lowes-holiday-clearance/ #deals
