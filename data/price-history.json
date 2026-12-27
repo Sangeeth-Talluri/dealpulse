@@ -9648,6 +9648,10 @@
    {
     "at": "2026-12-17T01:23:45.689929+00:00",
     "price": 16.73
+   },
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 16.74
    }
   ]
  },
@@ -34773,6 +34777,10 @@
    {
     "at": "2026-12-20T00:51:18.657416+00:00",
     "price": 6.47
+   },
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 10.0
    }
   ]
  },
@@ -66012,6 +66020,933 @@
    {
     "at": "2026-12-27T01:25:39.105745+00:00",
     "price": 96.81
+   }
+  ]
+ },
+ "45af8b0aec2b": {
+  "title": "L.L. Bean Sale on Apparel, Footwear and More up to 50% Off + Free S&H on $75+",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 75.0
+   }
+  ]
+ },
+ "5e362ee44125": {
+  "title": "Children's Place-Gymboree Store Closing Sale: 60-75% off everything + $4 Tees Flash Sale",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 4.0
+   }
+  ]
+ },
+ "f8ea5af00001": {
+  "title": "160L Mefirt 2-Section Rolling Laundry Hamper w/ Removable Bag & Wheels (Beige) $22 + Free ",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 22.0
+   }
+  ]
+ },
+ "aebbfdf1129f": {
+  "title": "2-Pk 50' Utilitech Indoor Integrated LED Multicolor Tape Light Strip $9 + Free S&H",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 9.0
+   }
+  ]
+ },
+ "70567cf88d92": {
+  "title": "Refurb: Anker 8-in-1 USB C Dual HDMI Laptop Docking Station $16.20 + Free S&H",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 16.2
+   }
+  ]
+ },
+ "ea42525f1f9c": {
+  "title": "Sonic Frontiers (PS5) $14.99 + Free Shipping w/ Prime or on $35+",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 14.99
+   }
+  ]
+ },
+ "9cece333efc4": {
+  "title": "Sonic X Shadow Generations (Switch 2) $19.99 + Free Shipping w/ Prime or on $35+",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 19.99
+   }
+  ]
+ },
+ "39dc25504378": {
+  "title": "168 Pieces LEGO Snowman Ornaments (40812) $8.22 + Free S&H w/ Prime or $35+",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 8.22
+   }
+  ]
+ },
+ "de03fc0531a7": {
+  "title": "CRAFTSMAN 8\" Long Nose Pliers $9.98 + Free Shipping w/ Prime or on $35+",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 9.98
+   }
+  ]
+ },
+ "f427393dd767": {
+  "title": "TerHavn 8-Outlet 6-USB Surge Protector Power Strip w/ 5' Flat Plug Extension Cord (900J, 1",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 12.99
+   }
+  ]
+ },
+ "eca246041db6": {
+  "title": "Refurb Excellent: 512GB Samsung Galaxy Z Fold7 Unlocked Smartphone $817 + Free S&H",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 817.0
+   }
+  ]
+ },
+ "f42dad86eec3": {
+  "title": "LG 30-in Wide 6.3 Cu. Ft. Freestanding Electric Convection Smart Range with 4 Elements, Ai",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 599.99
+   }
+  ]
+ },
+ "185b14d13bdd": {
+  "title": "Hoka Unisex Restore TC Slip-On Shoes (2 Colors) $88 + Free S&H",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 88.0
+   }
+  ]
+ },
+ "cc0425a6dd2a": {
+  "title": "CRAFTSMAN 20V 1.8-Gallon 1 HP Wet, Dry Shop Vacuum (Tool Only) $50 + Free S&H",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 50.0
+   }
+  ]
+ },
+ "b596dc96c77c": {
+  "title": "22L Patagonia Terravia Hiking Backpack (2 Colors) $87 + Free S&H over $99",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 87.0
+   }
+  ]
+ },
+ "ffc657af7063": {
+  "title": "Select Petco Stores: Aqueon QuietFlow 200 gph Canister Aquarium Filter $37.50 or less + Fr",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 37.5
+   }
+  ]
+ },
+ "18d8d2c356cc": {
+  "title": "Nike Men's ReactX Rejuven8 Recovery Shoes (Various) from $30 + Free S&H on $50+",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 30.0
+   }
+  ]
+ },
+ "73b9919759a2": {
+  "title": "65-Qt Coleman 316 Classic Series Insulated Portable Wheeled Cooler (Rock Grey) $41 + Free ",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 41.0
+   }
+  ]
+ },
+ "1922cf0281cd": {
+  "title": "Dyson Supersonic Nural Hair Dryer with Chitosan Post-Style Serum $329.99 Free Shipping Cos",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 329.99
+   }
+  ]
+ },
+ "e5481c7e5e11": {
+  "title": "Nike Women's Air Max 95 \"Big Bubble\" Shoes (Pink Glow/Off Noir/Pearl Pink/Metallic Silver)",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 72.97
+   }
+  ]
+ },
+ "98401ca2a65f": {
+  "title": "Nike Men's Air Trainer Huarache Shoes (Challenge Red/Black) $68.97 + Free Shipping",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 68.97
+   }
+  ]
+ },
+ "9b8670992f92": {
+  "title": "Nike Men's Air Force 1 '07 LX Vibram Shoes (Volt/Black/Speed Yellow/Black) $57.97 + Free S",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 57.97
+   }
+  ]
+ },
+ "f346c2c77d0a": {
+  "title": "Oster 6-Quart Digital Air Fryer with Viewing Window $44.99 + Free S&H w/ Prime at Woot!",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 44.99
+   }
+  ]
+ },
+ "1c46c23564c2": {
+  "title": "[New] Breville the Super Q\u2122 Blender, BBL920BTR, Black Truffle $249.99 + Free S&H w/ Prime ",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 249.99
+   }
+  ]
+ },
+ "0c8b3c6cd2e5": {
+  "title": "Nike Pegasus 1 G Golf Shoes (Barely Green or Hyper Pink) $68.97 + Free Shipping",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 68.97
+   }
+  ]
+ },
+ "9a36abef2ff9": {
+  "title": "Frigidaire PurePour Water and Ice Refrigerator Filter PWF-1 - Set of 3 $99.99 free Shippin",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 99.99
+   }
+  ]
+ },
+ "e17ec03ea967": {
+  "title": "RIDGID VT2534 7-Piece 1-1/4\" Car Cleaning Kit w/ 10 ft. Hose for Wet Dry Vacs $29.98 + Fre",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 29.98
+   }
+  ]
+ },
+ "5b8567f028a2": {
+  "title": "OurPeace V300-BRT 2-in-1 Walking Pad Treadmill w/ Handlebar & Incline $75.99 + Free Shippi",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 75.99
+   }
+  ]
+ },
+ "9b76f72e87c3": {
+  "title": "Galanz 116-Can 3.6 Cu Ft Beverage Cooler w/ Glass Door $158 + Free Shipping w/ Walmart+ or",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 158.0
+   }
+  ]
+ },
+ "a874ef22488f": {
+  "title": "Melissa & Doug Mini Sketch Pad - 50 Spiral-Bound Blank White Pages, 6 Inches x 9 Inches $3",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 3.99
+   }
+  ]
+ },
+ "a6cbc3e14282": {
+  "title": "UnderMine (PC Digital, Steam) $5",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 5.0
+   }
+  ]
+ },
+ "0b87794cbbb6": {
+  "title": "1000-Ct 1\" GSINODRS Holographic Silver Star Sticker Roll $2.80 w/ S&S",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 2.8
+   }
+  ]
+ },
+ "5779973a5022": {
+  "title": "Red Dead Redemption (PS5) $20",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 20.0
+   }
+  ]
+ },
+ "42a58a59fbb8": {
+  "title": "3M Pro-Grade NRR 30 dB Noise-Reducing Earmuffs $21.90",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 21.9
+   }
+  ]
+ },
+ "58652f62bee7": {
+  "title": "Hallmark Keepsake Disney Walle-E Christmas Ornament (Eve) $12.50",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 12.5
+   }
+  ]
+ },
+ "55cf211db2c5": {
+  "title": "2-Pk 48-Ct Taylors of Harrogate Green & Herbal Teas Sampler Box $8.35 w/ S&S",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 8.35
+   }
+  ]
+ },
+ "623e1f50b2b3": {
+  "title": "Alexa Shopping via Text Offer: Your First Order Place by Text Message Extra $5 Off (Limite",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 5.0
+   }
+  ]
+ },
+ "ad5f3dc665c1": {
+  "title": "Lenovo Legion Control Gaming Mouse Pad (Black): XXL $12.80, Large $8",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 12.8
+   }
+  ]
+ },
+ "3d4577f79592": {
+  "title": "Underworld (4K Ultra HD + Blu-ray) $13.25",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 13.25
+   }
+  ]
+ },
+ "29f7075a7531": {
+  "title": "10-Oz Duke Cannon Men's Bar Soaps (Various) $1.80",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 1.8
+   }
+  ]
+ },
+ "b758c56ae4bd": {
+  "title": "Madden NYC Men\u2019s Crown Combat Boots (Black or Brown, Sizes 7.5-13) $18",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 18.0
+   }
+  ]
+ },
+ "c78c887eacd0": {
+  "title": "Hallmark Keepsake Microsoft Halo UNSC Warthog Christmas Ornament $15",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 15.0
+   }
+  ]
+ },
+ "e0ed7f0e3c83": {
+  "title": "7-Count Emerald Cashews, Almonds & Dried Cranberries 100-Calorie Snack Packs  $4.84 at Ama",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 4.84
+   }
+  ]
+ },
+ "e8ad3e351cfb": {
+  "title": "Kensington Clamshell Stay-On Laptop Case  $16 at Amazon",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 16.0
+   }
+  ]
+ },
+ "8017bf1a0656": {
+  "title": "e.l.f. SKIN Holy Hydration! e.l.f.ssentials Travel Trio  $11 at Amazon",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 11.0
+   }
+  ]
+ },
+ "ff8d4802039a": {
+  "title": "MUK LUKS Women's Jackie Faux Suede Boot  $15 at Walmart",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 15.0
+   }
+  ]
+ },
+ "dde25c0f69ed": {
+  "title": "Tramontina Everyday 5 Qt Aluminum Nonstick Covered Dutch Oven  $15 at Walmart",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 15.0
+   }
+  ]
+ },
+ "19421971d758": {
+  "title": "2-Pack 4oz Soeos Whole Dried Chilies  $4.99 at Walmart",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 4.99
+   }
+  ]
+ },
+ "7016d7b32eeb": {
+  "title": "Thyme & Table 32oz Luna Stainless Steel Tumbler w/ Handle, Dual Straw Lid  $12 at Walmart",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 12.0
+   }
+  ]
+ },
+ "050151484a47": {
+  "title": "Reebok Boy's Athletic Tank Top & Shorts  $5.78 at Walmart",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 5.78
+   }
+  ]
+ },
+ "e608bef18e1c": {
+  "title": "Scoop Women's and Women's Plus Ribbed Cardigan Sweater  $10 at Walmart",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 10.0
+   }
+  ]
+ },
+ "3ffd39072abb": {
+  "title": "15.9oz Knorr Granulated Beef Bouillon  $2.52 at Amazon",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 2.52
+   }
+  ]
+ },
+ "716a72cd9266": {
+  "title": "TidyMister Pool Skimmer Net with Front Double Layer Net  $9.49 at Amazon",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 9.49
+   }
+  ]
+ },
+ "47ba27865663": {
+  "title": "Funko POP! Rides Deluxe Star Wars: The Mandalorian with Grogu in AT-RT  $14 at Walmart",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 14.0
+   }
+  ]
+ },
+ "7b51314760c8": {
+  "title": "3-Pack Multipet Plush Holiday Loofa Dog Toys  $4.98 at Walmart",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 4.98
+   }
+  ]
+ },
+ "57cb1e844f6c": {
+  "title": "6-Pack 16.9-Oz Coca-Cola Zero Sugar Soda Bottles  $3.94 at Amazon",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 3.94
+   }
+  ]
+ },
+ "eea07a96911d": {
+  "title": "Amazon - Almay Black Eyeliner Pencil with Built-In Sharpener $2.68",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 2.68
+   }
+  ]
+ },
+ "9ba657cd49d9": {
+  "title": "Anker 8-in-1 USB-C Hub Docking Station for $16.20 Shipped",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 16.2
+   }
+  ]
+ },
+ "aa152bdfbf1e": {
+  "title": "AMC+ Premium, Starz, and MGM+ for $6.75 a month",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 6.75
+   }
+  ]
+ },
+ "22a7b590f526": {
+  "title": "Legion Control Gaming Mouse Pad XXL for $12.79",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 12.79
+   }
+  ]
+ },
+ "e85e8b7b5809": {
+  "title": "Underworld 4K Blu-ray for $13.24",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 13.24
+   }
+  ]
+ },
+ "172acbf8675f": {
+  "title": "Conwithna Key Holder Hooks Organizer Hanger Rack for $3.84",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 3.84
+   }
+  ]
+ },
+ "a78b5322b42b": {
+  "title": "Upright Bamboo Napkin Holder for $6.49",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 6.49
+   }
+  ]
+ },
+ "f292fc080b64": {
+  "title": "2/$12.25 or less S&S and MultiBuy  AMZ   ARM & HAMMER Plus Softener Detergent, Orchard Blo",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 12.25
+   }
+  ]
+ },
+ "30e291bb2ee9": {
+  "title": "OSJ COOK Air Fryer Basket for Oven, Oven Air Fryer Basket and Tray Set | 15.9\"x9.8\" Stainl",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 14.49
+   }
+  ]
+ },
+ "9cb3873609ef": {
+  "title": "$17.91: Yvolution Glider Air Folding 3-Wheel Kids' Scooter, Black/Grey",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 17.91
+   }
+  ]
+ },
+ "3997c57f436c": {
+  "title": "[SnS, AC] $4.20 or $3.43 | Nature's Bounty Vitamin C 500mg, 250 Tablets at Amazon",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 4.2
+   }
+  ]
+ },
+ "c0dd9e130d2f": {
+  "title": "OtterBox Symmetry Series MagSafe Case for iPhone 16 Pro Max (Floral Romance) $11.49",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 11.49
+   }
+  ]
+ },
+ "100846bb23ee": {
+  "title": "Military Only: Final Fantasy Resonance, Halo Campaign Evolved, Pokemon Legends Z-A & More ",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 20.0
+   }
+  ]
+ },
+ "4bc00159e45a": {
+  "title": "14\" Under Cabinet Lights\uff082-Pack\uff09Stick-On Wireless Rechargeable Battery 88 LED 3 Color Moti",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 10.0
+   }
+  ]
+ },
+ "b8e4dc500c3c": {
+  "title": "Chase offer YMMV: Stanley.com 25% cash back up to $20",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 20.0
+   }
+  ]
+ },
+ "97b789c0e5c3": {
+  "title": "1 Meter Apple USB-C Woven Charging Cable (Bulk Packaging), 3 Pack $21.99, 2 Pack $16.99, 1",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 21.99
+   }
+  ]
+ },
+ "33c3ad014445": {
+  "title": "14-Oz Stanley Quencher H2.0 Flow State Tumbler $12.50",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 12.5
+   }
+  ]
+ },
+ "da114d880f34": {
+  "title": "Hallmark Ornament (Harry Potter Mystery Series 4, Shatterproof), or Stitch or Minecraft $3",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 3.99
+   }
+  ]
+ },
+ "b372c05fd18b": {
+  "title": "Hallmark Keepsake Star Wars Ornament (in a Galaxy Far, Far Away ) $14.99",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 14.99
+   }
+  ]
+ },
+ "90eb3371afdc": {
+  "title": "TCL 75\" QM64L High Contrast QD-MINI-LED 4K AI Smart Fire TV  $681 at Amazon",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 681.0
+   }
+  ]
+ },
+ "2a1a86a97e11": {
+  "title": "Samsung - Refurbished Excellent - Galaxy Z Fold6 512GB F956U Unlocked - Crafted Black $624",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 624.99
+   }
+  ]
+ },
+ "305adcd9a251": {
+  "title": "GIGABYTE GAMING A16: 16\" FHD+ IPS 165Hz, RTX 5050, Ryzen 7 170, 16GB DDR5, 512GB SSD $969.",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 969.99
+   }
+  ]
+ },
+ "648cd8e7f57b": {
+  "title": "HP OMEN Transcend 14: 14\" 120Hz 3K OLED, Intel Ultra 9 285H, RTX 5070, 32GB LPDDR5, 1TB SS",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 1899.99
+   }
+  ]
+ },
+ "0a8972b708d5": {
+  "title": "$1229.99* | 65\" LG OLED evo AI 4K C6 Series Smart TV (2026) at Amazon",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 1229.99
+   }
+  ]
+ },
+ "57d1512686d0": {
+  "title": "$850 FS PRIME WOOT (NEW) Samsung Galaxy S25 Ultra - 512GB (Unlocked)",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 850.0
+   }
+  ]
+ },
+ "bae75b2a0c3a": {
+  "title": "TCL 75\" Class QM64L Series QD-Mini LED 4K UHD 144Hz Smart Fire TV with Dolby Vision IQ & D",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 680.0
+   }
+  ]
+ },
+ "af80e7abc57b": {
+  "title": "Grand Theft Auto VI + Vintage Vice City Pack (PS5 Digital Key Code) $66",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 66.0
+   }
+  ]
+ },
+ "e9cda42e51cb": {
+  "title": "JBL Tune 530BT Wireless On-Ear Headphones (Various Colors) $29.95",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 29.95
+   }
+  ]
+ },
+ "d8f8ee30fc4d": {
+  "title": "ESTWING 26\" Wood Splitting Camper's Axe  $48 at Walmart",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 48.0
+   }
+  ]
+ },
+ "3b6e44d704be": {
+  "title": "Ozark Trail 12\" M.1 Timber Kids' Balance Bike  $48 at Walmart",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 48.0
+   }
+  ]
+ },
+ "7a4dab807e3e": {
+  "title": "Zebco Saltfisher Inshore Spin Fishing Combo  $25 at Walmart",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 25.0
+   }
+  ]
+ },
+ "087bd7fb9fba": {
+  "title": "Easy Spirit Women's Blake Mules  $25 at Walmart",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 25.0
+   }
+  ]
+ },
+ "6e9ef45ee37c": {
+  "title": "Lecoolife 21V Cordless Handheld Electric Leaf Blower  $33 at Amazon",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 33.0
+   }
+  ]
+ },
+ "8508b091add2": {
+  "title": "Amazon - JBL Tune 530BT Wireless On-Ear Headphones (4 Colors) $29.95",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 29.95
+   }
+  ]
+ },
+ "219fbd473487": {
+  "title": "Coleman 65qt Insulated Wheeled Cooler for $40.99 Shipped",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 40.99
+   }
+  ]
+ },
+ "581795b89aed": {
+  "title": "Baseus W1 4K Window Camera for $39.99 Shipped",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 39.99
+   }
+  ]
+ },
+ "1375abdb7510": {
+  "title": "46mm Apple Watch Series 12 (Various Sizes & Colors) $349.00",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 349.0
+   }
+  ]
+ },
+ "8735990079be": {
+  "title": "Nike Men's Air Max Alpha Trainer 6 Premium Workout Shoes (Black / Pencil Point / Anthracit",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 45.97
+   }
+  ]
+ },
+ "deb23bd3b689": {
+  "title": "$169.99: Ninja Foodi Smart 5-in-1 Indoor Grill & 4-qt Air Fryer, Black, LG451BK at Woot!",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 169.99
+   }
+  ]
+ },
+ "4b207ccb71e1": {
+  "title": "DEWALT 20V MAX Brushless 4-Tool Combo Kit (DCK427D2) w/ 2x 2.0Ah Batteries $229.93 at Runn",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 229.93
+   }
+  ]
+ },
+ "8e87747f7e1f": {
+  "title": "$34.99: Anker MagGo MagSafe 15W Charging Stand - Magnetic 360\u00b0 Wireless Charging Station, ",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 34.99
+   }
+  ]
+ },
+ "ad0ee9418c42": {
+  "title": "iRobot Roomba Plus 575X Combo Robot Vacuum & Mop (Various Colors & Options) $499.99",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 499.99
+   }
+  ]
+ },
+ "913f9da56320": {
+  "title": "$199.99: [Factory Reconditioned] Shark IP3251 PowerDetect Cordless Vacuum with HEPA Filter",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 199.99
+   }
+  ]
+ },
+ "fa7089a7a199": {
+  "title": "Shark SpeedStyle Essential Hair Dryer, HD301BK Black/Rose Gold $49.99 Reg $199.99 in-store",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 49.99
+   }
+  ]
+ },
+ "256c83604633": {
+  "title": "Samsung Galaxy Watch7 44mm Bluetooth Smartwatch (Silver, Watch7 Only, Bluetooth) $159.99",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 159.99
+   }
+  ]
+ },
+ "88dc209bcabd": {
+  "title": "LG - 75\" Class 75B Series QNED AI Mini LED 4K Smart webOS TV (2026) $362.99",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 362.99
+   }
+  ]
+ },
+ "3a28c7503ad4": {
+  "title": "$1599.99 5060",
+  "points": [
+   {
+    "at": "2026-12-27T08:42:25.252173+00:00",
+    "price": 1599.99
    }
   ]
  }
