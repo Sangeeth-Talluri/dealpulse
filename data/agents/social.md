@@ -1,5 +1,5 @@
 🔥 Deal Score 99: Up to 65% Off Kohls Christmas Clearance | Stockings, Decor, Ornaments & More Under $5 — $5.0 at See deal (via Hip2Save) https://hip2save.com/deals/kohls-christmas-clearance/ #deals
+🔥 Deal Score 95: Bath & Body Works Semi-Annual Sale: Savings on Select Items 75% Off & More + Free Pickup — $None at See deal (via Slickdeals Frontpage) https://slickdeals.net/f/20591796-bath-body-works-semi-annual-sale-savings-on-select-items-75-off-more-free-pickup?utm_source=rss&utm_content=fp&utm_medium=RSS2 #deals
+🔥 Deal Score 95: Kohl's End-of-Year Clearance Sale: Holiday Finds, Closeouts & More Up to 70% Off & More + Free Pickup — $None at Kohl'S (via Slickdeals Frontpage) https://slickdeals.net/f/20586333-kohls-end-of-year-clearance-70-off-holiday-finds-closeouts-more?utm_source=rss&utm_content=fp&utm_medium=RSS2 #deals
+🔥 Deal Score 95: *HOT* Up to 80% Off Macy’s Toys + BOGO Free Sale — $None at See deal (via Hip2Save) https://hip2save.com/deals/macys-toys/ #deals
 🔥 Deal Score 95: Target Clearance Event | Up to 50% Off Accessories, Apparel, Decor & More — $None at Target (via Hip2Save) https://hip2save.com/deals/target-clearance/ #deals
-🔥 Deal Score 95: Walgreens Christmas Clearance | Up to 70% Off Candy, Decor, Beauty & More — $None at Lg (via Hip2Save) https://hip2save.com/deals/walgreens-christmas-clearance/ #deals
-🔥 Deal Score 95: HURRY! Up to 65% Off lululemon Pants + Free Shipping — $None at See deal (via Hip2Save) https://hip2save.com/deals/lululemon-pants/ #deals
-🔥 Deal Score 95: Walmart Christmas Clearance | 50% Off Gift Wrap, Decor & More — $None at Walmart (via Hip2Save) https://hip2save.com/deals/walmart-christmas-clearance/ #deals
