@@ -1,5 +1,5 @@
-🔥 Deal Score 95: Life is Good Flash Sale: Up to 50% Off + Extra 20% Off + Free S&H on $35+ — $35.0 at See deal (via Slickdeals Frontpage) https://slickdeals.net/f/20590449-life-is-good-flash-sale-up-to-50-off-extra-20-off-free-s-h-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2 #deals
-🔥 Deal Score 95: Walmart Christmas Clearance | 50% Off Candles, Decor, Beauty & More — $None at Walmart (via Hip2Save) https://hip2save.com/deals/walmart-christmas-clearance/ #deals
-🔥 Deal Score 95: Up to 75% Off Michaels Christmas Clearance | Crafts, Decor & More from 40¢ — $None at See deal (via Hip2Save) https://hip2save.com/deals/michaels-clearance/ #deals
-🔥 Deal Score 95: Up to 80% Off The Container Store Clearance (Hurry, Items Selling Fast!) — $None at See deal (via Hip2Save) https://hip2save.com/deals/the-container-store-clearance/ #deals
-🔥 Deal Score 95: Up to 75% Off Lowe’s Christmas Clearance | Prices from 99¢ — $None at See deal (via Hip2Save) https://hip2save.com/deals/lowes-holiday-clearance/ #deals
+🔥 Deal Score 99: Up to 90% Off Balsam Hill Christmas Clearance | Ornament Sets Just $4 (Reg. $59) — $4.0 at See deal (via Hip2Save) https://hip2save.com/deals/balsam-hill/ #deals
+🔥 Deal Score 99: Up to 55% Off World Market Christmas Clearance | Prices from $2.24 — $2.24 at See deal (via Hip2Save) https://hip2save.com/deals/world-market-clearance/ #deals
+🔥 Deal Score 95: Lowe's Christmas/Holiday Decoration Clearance: Lights, Home Decor, Outdoor Decor 75% Off & More + Free Pickup — $None at Lowe'S (via Slickdeals Frontpage) https://slickdeals.net/f/20583201-lowe-s-christmas-holiday-decoration-clearance-lights-home-decor-outdoor-decor-75-off-more-free-pickup?utm_source=rss&utm_content=fp&utm_medium=RSS2 #deals
+🔥 Deal Score 95: Up to 50% Off UGG Boots & Shoes + Free Shipping — $None at See deal (via Hip2Save) https://hip2save.com/deals/ugg-boots/ #deals
+🔥 Deal Score 95: Up to 50% Off Hallmark Christmas Clearance | Save on Ornaments, Mugs & More — $None at See deal (via Hip2Save) https://hip2save.com/deals/hallmark-clearance/ #deals
