@@ -1,5 +1,5 @@
 🔥 Deal Score 99: Up to 65% Off Kohls Christmas Clearance | Stockings, Decor, Ornaments & More Under $5 — $5.0 at See deal (via Hip2Save) https://hip2save.com/deals/kohls-christmas-clearance/ #deals
-🔥 Deal Score 95: Bath & Body Works Semi-Annual Sale: Savings on Select Items 75% Off & More + Free Pickup — $None at See deal (via Slickdeals Frontpage) https://slickdeals.net/f/20591796-bath-body-works-semi-annual-sale-savings-on-select-items-75-off-more-free-pickup?utm_source=rss&utm_content=fp&utm_medium=RSS2 #deals
-🔥 Deal Score 95: Kohl's End-of-Year Clearance Sale: Holiday Finds, Closeouts & More Up to 70% Off & More + Free Pickup — $None at Kohl'S (via Slickdeals Frontpage) https://slickdeals.net/f/20586333-kohls-end-of-year-clearance-70-off-holiday-finds-closeouts-more?utm_source=rss&utm_content=fp&utm_medium=RSS2 #deals
-🔥 Deal Score 95: *HOT* Up to 80% Off Macy’s Toys + BOGO Free Sale — $None at See deal (via Hip2Save) https://hip2save.com/deals/macys-toys/ #deals
-🔥 Deal Score 95: Target Clearance Event | Up to 50% Off Accessories, Apparel, Decor & More — $None at Target (via Hip2Save) https://hip2save.com/deals/target-clearance/ #deals
+🔥 Deal Score 95: End of the Year Sale: 50% off + Extra 50% off Clearance Items  at Eddie Bauer — $None at See deal (via BensBargains) https://bensbargains.com/bargain/end-of-the-year-sale-50-off-extra-50-off-clearance-items-1108478/#rss #deals
+🔥 Deal Score 94: *HOT* Up to 80% Off Macy’s Toys + BOGO Free Sale — $None at See deal (via Hip2Save) https://hip2save.com/deals/macys-toys/ #deals
+🔥 Deal Score 94: Target Clearance Event | Up to 50% Off Accessories, Apparel, Decor & More — $None at Target (via Hip2Save) https://hip2save.com/deals/target-clearance/ #deals
+🔥 Deal Score 94: Walgreens Christmas Clearance | Up to 70% Off Candy, Decor, Beauty & More — $None at Lg (via Hip2Save) https://hip2save.com/deals/walgreens-christmas-clearance/ #deals
