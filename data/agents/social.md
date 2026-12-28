@@ -1,5 +1,5 @@
 🔥 Deal Score 99: Up to 90% Off Balsam Hill Christmas Clearance | Ornament Sets Just $4 (Reg. $59) — $4.0 at See deal (via Hip2Save) https://hip2save.com/deals/balsam-hill/ #deals
 🔥 Deal Score 99: Up to 55% Off World Market Christmas Clearance | Prices from $2.24 — $2.24 at See deal (via Hip2Save) https://hip2save.com/deals/world-market-clearance/ #deals
-🔥 Deal Score 95: Up to 50% Off UGG Slippers, Boots & Shoes + Free Shipping — $None at See deal (via Hip2Save) https://hip2save.com/deals/ugg-boots/ #deals
-🔥 Deal Score 94: Up to 50% Off Hallmark Christmas Clearance | Save on Ornaments, Mugs & More — $None at See deal (via Hip2Save) https://hip2save.com/deals/hallmark-clearance/ #deals
-🔥 Deal Score 94: 70% Off Lauren Ralph Lauren Women’s Coats on Macys.com + FREE Shipping — $None at See deal (via Hip2Save) https://hip2save.com/deals/macys-coats/ #deals
+🔥 Deal Score 95: Up to 75% Off Lowe’s Christmas Clearance | Prices from 99¢ — $None at See deal (via Hip2Save) https://hip2save.com/deals/lowes-holiday-clearance/ #deals
+🔥 Deal Score 94: Up to 50% Off UGG Slippers, Boots & Shoes + Free Shipping — $None at See deal (via Hip2Save) https://hip2save.com/deals/ugg-boots/ #deals
+🔥 Deal Score 93: Up to 50% Off Hallmark Christmas Clearance | Save on Ornaments, Mugs & More — $None at See deal (via Hip2Save) https://hip2save.com/deals/hallmark-clearance/ #deals
