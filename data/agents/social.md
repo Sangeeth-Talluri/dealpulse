@@ -2,4 +2,4 @@
 🔥 Deal Score 99: Over 70% Off adidas Shoes + Free Shipping = Styles from $23 Shipped! — $23.0 at Ebay (via Hip2Save) https://hip2save.com/deals/adidas-ebay/ #deals
 🔥 Deal Score 99: Up to 75% Off Old Navy Clearance = Styles from $2.47 — $2.47 at Old Navy (via Hip2Save) https://hip2save.com/deals/old-navy-clearance/ #deals
 🔥 Deal Score 99: BOGO 50% Off Barebells Protein Bars + FREE Shipping = Just $1.75 Per Bar! — $1.75 at See deal (via Hip2Save) https://hip2save.com/deals/barebells-protein-bars/ #deals
-🔥 Deal Score 95: Up to 50% Off UGG Slippers, Boots & Shoes + Free Shipping — $None at See deal (via Hip2Save) https://hip2save.com/deals/ugg-boots/ #deals
+🔥 Deal Score 94: Up to 50% Off UGG Slippers, Boots & Shoes + Free Shipping — $None at See deal (via Hip2Save) https://hip2save.com/deals/ugg-boots/ #deals
