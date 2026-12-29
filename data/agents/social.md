@@ -1,5 +1,5 @@
+🔥 Deal Score 99: Up to 65% Off Birkenstock Sandals + Free Shipping | Styles from $18.54 Shipped — $18.54 at See deal (via Hip2Save) https://hip2save.com/deals/zappos-birkenstocks/ #deals
+🔥 Deal Score 99: Over 70% Off adidas Shoes + Free Shipping = Styles from $23 Shipped! — $23.0 at Ebay (via Hip2Save) https://hip2save.com/deals/adidas-ebay/ #deals
+🔥 Deal Score 99: Up to 75% Off Old Navy Clearance = Styles from $2.47 — $2.47 at Old Navy (via Hip2Save) https://hip2save.com/deals/old-navy-clearance/ #deals
 🔥 Deal Score 99: BOGO 50% Off Barebells Protein Bars + FREE Shipping = Just $1.75 Per Bar! — $1.75 at See deal (via Hip2Save) https://hip2save.com/deals/barebells-protein-bars/ #deals
-🔥 Deal Score 99: Up to 90% Off Balsam Hill Christmas Clearance | Ornament Sets Just $4 (Reg. $59) — $4.0 at See deal (via Hip2Save) https://hip2save.com/deals/balsam-hill/ #deals
-🔥 Deal Score 95: 50% Off My Texas House Christmas Trees + Free Shipping Walmart.com — $None at Walmart (via Hip2Save) https://hip2save.com/deals/my-texas-house-led-trees/ #deals
-🔥 Deal Score 93: Up to 75% Off Lowe’s Christmas Clearance | Prices from 99¢ — $None at See deal (via Hip2Save) https://hip2save.com/deals/lowes-holiday-clearance/ #deals
-🔥 Deal Score 92: Up to 50% Off UGG Slippers, Boots & Shoes + Free Shipping — $None at See deal (via Hip2Save) https://hip2save.com/deals/ugg-boots/ #deals
+🔥 Deal Score 95: Up to 50% Off UGG Slippers, Boots & Shoes + Free Shipping — $None at See deal (via Hip2Save) https://hip2save.com/deals/ugg-boots/ #deals
