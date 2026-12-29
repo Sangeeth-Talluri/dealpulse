@@ -1,5 +1,5 @@
-🔥 Deal Score 99: Up to 65% Off Birkenstock Sandals + Free Shipping | Styles from $18.54 Shipped — $18.54 at See deal (via Hip2Save) https://hip2save.com/deals/zappos-birkenstocks/ #deals
-🔥 Deal Score 99: Over 70% Off adidas Shoes + Free Shipping = Styles from $23 Shipped! — $23.0 at Ebay (via Hip2Save) https://hip2save.com/deals/adidas-ebay/ #deals
-🔥 Deal Score 99: Up to 75% Off Old Navy Clearance = Styles from $2.47 — $2.47 at Old Navy (via Hip2Save) https://hip2save.com/deals/old-navy-clearance/ #deals
-🔥 Deal Score 99: BOGO 50% Off Barebells Protein Bars + FREE Shipping = Just $1.75 Per Bar! — $1.75 at See deal (via Hip2Save) https://hip2save.com/deals/barebells-protein-bars/ #deals
-🔥 Deal Score 94: Up to 50% Off UGG Slippers, Boots & Shoes + Free Shipping — $None at See deal (via Hip2Save) https://hip2save.com/deals/ugg-boots/ #deals
+🔥 Deal Score 99: ULTA Clearance Finds Up to 75% Off! Makeup Deals Starting at Just $2 — $2.0 at Ulta (via Hip2Save) https://hip2save.com/deals/ulta-sale/ #deals
+🔥 Deal Score 95: Up to 50% Off Walmart Clearance Furniture | Wood Dining Table Just $139! — $139.0 at Walmart (via Hip2Save) https://hip2save.com/deals/walmart-furniture-clearance/ #deals
+🔥 Deal Score 95: Skip the Store! Walmart’s 75% Off Christmas Clearance Is Live ONLINE — $None at Walmart (via Hip2Save) https://hip2save.com/deals/walmart-christmas-clearance/ #deals
+🔥 Deal Score 92: Up to 50% Off UGG Slippers, Boots & Shoes + Free Shipping — $None at See deal (via Hip2Save) https://hip2save.com/deals/ugg-boots/ #deals
+🔥 Deal Score 92: J.Crew Factory: Extra 70% Off Clearance: Men's Cloudwash Fleece Hoodie $30, Women's Wool-Blend Coat $54 & More + Free Shipping on $99+ — $30.0 at See deal (via Slickdeals search: Clothes & Fashion) https://slickdeals.net/f/20601102-j-crew-factory-extra-70-off-clearance-men-s-cloudwash-fleece-hoodie-30-women-s-wool-blend-coat-54-more-free-shipping-on-99?utm_source=rss&utm_content=def&utm_medium=RSS2 #deals
