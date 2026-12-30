@@ -1372,6 +1372,10 @@
    {
     "at": "2026-12-13T01:01:06.032736+00:00",
     "price": 9.99
+   },
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 8.99
    }
   ]
  },
@@ -5542,6 +5546,10 @@
    {
     "at": "2026-12-13T14:23:05.087529+00:00",
     "price": 22.61
+   },
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 33.0
    }
   ]
  },
@@ -9948,6 +9956,10 @@
    {
     "at": "2026-12-24T18:40:11.720466+00:00",
     "price": 7.29
+   },
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 7.0
    }
   ]
  },
@@ -72580,6 +72592,10 @@
    {
     "at": "2026-12-28T18:55:20.332443+00:00",
     "price": 29.0
+   },
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 24.0
    }
   ]
  },
@@ -73741,6 +73757,10 @@
    {
     "at": "2026-12-29T02:20:10.473700+00:00",
     "price": 8.64
+   },
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 6.99
    }
   ]
  },
@@ -73813,6 +73833,10 @@
    {
     "at": "2026-12-29T02:20:10.473700+00:00",
     "price": 16.49
+   },
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 9.99
    }
   ]
  },
@@ -80629,6 +80653,1653 @@
    {
     "at": "2026-12-30T15:59:35.608294+00:00",
     "price": 32.0
+   }
+  ]
+ },
+ "270be4dc0405": {
+  "title": "Levi's: Extra Savings on Sale Styles 50% Off + Free S&H on $75+",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 75.0
+   }
+  ]
+ },
+ "5668e1978cfe": {
+  "title": "Up to 75% Off Burt\u2019s Bees Baby Clothing | Pajamas, Outfit Sets & More From $4.67",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 4.67
+   }
+  ]
+ },
+ "f765d89c2e13": {
+  "title": "Up to 50% Off The North Face Clothing & Outerwear | Styles from $16.98 Shipped",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 16.98
+   }
+  ]
+ },
+ "43c81385d7af": {
+  "title": "Up to 65% Off Keds Women\u2019s & Kids Shoes | Styles from $20.99",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 20.99
+   }
+  ]
+ },
+ "593d5c20eb2c": {
+  "title": "Prime Members: AXEVMEN Waterproof Touchscreen-Friendly Winter Gloves $6.50 + Free S&H",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 6.5
+   }
+  ]
+ },
+ "e07a6fd7f3bc": {
+  "title": "3.3-Oz Colgate Total Deep Clean Toothpaste + $5 ExtraBucks Rewards 2 for $4.40 + Free Pick",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 5.0
+   }
+  ]
+ },
+ "b789af62a362": {
+  "title": "Amazon - iMATCHME Sugar Free Beet Root Gummies with L-Theanine, 60 Count $7.19",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 7.19
+   }
+  ]
+ },
+ "e31b4c82a5e0": {
+  "title": "Grab Team Fav Laundry Sauce Products at Target (+ Free $15 Gift Card Offer!)",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 15.0
+   }
+  ]
+ },
+ "93e68976d097": {
+  "title": "GMETINK Tempered Glass Camera Lens Protector for iPhone 17 Pro or Pro Max (Sparkle Colors)",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 3.49
+   }
+  ]
+ },
+ "2a5ce8227189": {
+  "title": "Walgreens Pick Up 1/3-9 BOGO Chunky Canned or Microwave Bowls of Soup 2/$4.05 or less ac",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 4.05
+   }
+  ]
+ },
+ "412a3e93edf5": {
+  "title": "2-Pair Schwer Latex Coated Waterproof Winter Work Gloves, Large (Winter Orange, size M-XXL",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 7.59
+   }
+  ]
+ },
+ "1e063c4ce789": {
+  "title": "14\"-24\" Luxspire Adjustable Suction Cup Towel Bar: Black $8.99, Silver $9.99, Glossy Gold ",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 8.99
+   }
+  ]
+ },
+ "ae7ab4f4c370": {
+  "title": "89-Piece Sewing Kit w/ Thread, Buttons, Scissors, Needles, & Tape Measure (Black) $3.49 + ",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 3.49
+   }
+  ]
+ },
+ "a76231df6401": {
+  "title": "AMOAMI 17\"x30\" Chenille Indoor Door Mat (Various) $8.99 + Free Shipping w/ Prime or on $35",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 8.99
+   }
+  ]
+ },
+ "2b2e91dcc359": {
+  "title": "Carhartt Insulated Lunch Cooler (Brown or Gravel) $18.26 + Free Shipping w/ Prime or on $3",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 18.26
+   }
+  ]
+ },
+ "f89baf22da98": {
+  "title": "The Beatles \"Abbey Road\" Anniversary (Vinyl) $19.53 + Free Shipping w/ Prime or on $35+",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 19.53
+   }
+  ]
+ },
+ "4d150e537172": {
+  "title": "Hallmark Minecraft Creeper Funko POP! Christmas Ornament $3.24 + Free Shipping w/ Prime or",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 3.24
+   }
+  ]
+ },
+ "51c78afd2ea7": {
+  "title": "Hallmark IT Pennywise Figural Christmas Tree Ornament $2.74 + Free Shipping w/ Prime or on",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 2.74
+   }
+  ]
+ },
+ "8444ddaa0f3f": {
+  "title": "Dockers Men's Pullman Loafer Shoes (Black or Brown) $23.63 + Free Shipping",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 23.63
+   }
+  ]
+ },
+ "bf94f10867cf": {
+  "title": "Vance Men's Catamaran Slip-on Shoes (Black or Brown) $22.50 + Free Shipping",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 22.5
+   }
+  ]
+ },
+ "20949a360cde": {
+  "title": "3' 100W Baseus 2-in-1 Retractable USB-C Cable w/ 2.5W Apple Watch Wireless Charger $13.50 ",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 13.5
+   }
+  ]
+ },
+ "bdeccd0487c9": {
+  "title": "adidas Women's Galaxy 7 Running Shoes (Cloud White/Zero Metallic/Core Black) $23.99 + Free",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 23.99
+   }
+  ]
+ },
+ "e95b4561958a": {
+  "title": "10000mAh MIISSO Mini Power Bank w/ Built-In USB-C & Lightning Cables (Various Colors) $14.",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 14.99
+   }
+  ]
+ },
+ "28d719aa50ab": {
+  "title": "LISEN 3 in 1 Fast Travel Charger w/ Wall Plug & Built in Cable, 35W Power Bank (White) $19",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 19.99
+   }
+  ]
+ },
+ "5223debb76be": {
+  "title": "Play-Doh Kitchen Creations Ultimate Cookie Baking Playset w/ Toy Mixer, 25 Tools & 15 Cans",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 15.63
+   }
+  ]
+ },
+ "2ce768230a95": {
+  "title": "12-Pk ETENWOLF Vacuum Storage Bags w/ USB-C Rechargeable Air Pump $10 + Free Shipping w/ P",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 10.0
+   }
+  ]
+ },
+ "04cddbc4cea6": {
+  "title": "Round Trip Las Vegas to Sydney Australia $925 Airfares on Air Canada BE with 1 Free Checke",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 925.0
+   }
+  ]
+ },
+ "27c4f9ea47bb": {
+  "title": "10' Ainfox Offset Cantilever Patio Umbrella w/ Cross Base & w/ 360\u00b0 Rotation $75 + Free S&",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 75.0
+   }
+  ]
+ },
+ "257f76165e99": {
+  "title": "Everyfun Double Hammock w/ Heavy-Duty Steel Stand (Rainbow) $50 + Free S&H",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 50.0
+   }
+  ]
+ },
+ "43d02a98d82e": {
+  "title": "Anker Zolo 20,000mAh 30W USB-C Fast Charging Power Bank Travel Charger $36 + Free S&H",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 36.0
+   }
+  ]
+ },
+ "a94913132f8b": {
+  "title": "Joseph Abboud Men's Alan II Leather Cap Toe Lace-Up Boots (Cognac or Black) $55 + Free S&H",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 55.0
+   }
+  ]
+ },
+ "e32f38e19d54": {
+  "title": "Nike Men's: Air Force 1 NYvNY (White/Volt) or Kobe Air Force 1 Low (Grey/Green) $70 + Free",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 70.0
+   }
+  ]
+ },
+ "116dac699253": {
+  "title": "OCQOCQ Men's 15-Zone Heated Vest w/ 16000mAh Battery (Black) $46 + Free S&H",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 46.0
+   }
+  ]
+ },
+ "ef8ddcea250e": {
+  "title": "24-Pk Cottonelle Ultra Toilet Paper Family Mega Rolls (Clean or Soft) 2 for $37.45 w/ S&S ",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 37.45
+   }
+  ]
+ },
+ "21148b6766a2": {
+  "title": "[Prime] 16\" RIDGE WASHER 4000 PSI Pressure Washer Undercarriage Cleaner w/ Extension Wands",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 26.99
+   }
+  ]
+ },
+ "ef9ef2f0366f": {
+  "title": "lululemon Men's or Women's SwayDay Mule Slip-On Shoes (Various) $59 + Free Shipping",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 59.0
+   }
+  ]
+ },
+ "1dcedf53567a": {
+  "title": "Cert Refurb: Bose SoundLink Revolve+ II Bluetooth Speaker (Black or White) $149.99 + Free ",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 149.99
+   }
+  ]
+ },
+ "4bebbc415a68": {
+  "title": "Ainfox 10' Offset Cantilever Patio Umbrella w/ 360\u00b0 Rotation, 5-Level Tilt, UPF 50+ Canopy",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 75.0
+   }
+  ]
+ },
+ "7b7fce578150": {
+  "title": "Acer Aspire Lite 15.6\u201d FHD IPS Laptop, Ryzen 5 3500U, 8GB RAM, 512GB SSD \u2013 $399.99 + Free ",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 399.99
+   }
+  ]
+ },
+ "013aa4f2629b": {
+  "title": "Insignia\u2122 - 55\" Class F50 Series LED 4K UHD Smart Fire TV $199 W/free shipping.",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 199.0
+   }
+  ]
+ },
+ "3e30f8697e5a": {
+  "title": "65\" Panasonic W85C 4K 120Hz QD-Mini LED Smart Google TV $399.99 + Free Shipping",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 399.99
+   }
+  ]
+ },
+ "0981cbe29731": {
+  "title": "Mountain Hardwear Women's Tiberondack Down Parka (Various) $103.91 + Free Shipping",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 103.91
+   }
+  ]
+ },
+ "e64c0406f335": {
+  "title": "JUOIFIP Unisex App-Controlled Rechargeable Heated Socks (Black) $29.99 + Free Shipping",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 29.99
+   }
+  ]
+ },
+ "375e6ed0e3ca": {
+  "title": "Jzones 4K 3-Channel Dash Cam with Sony Starvis2 & 64GB Card Included - $59.99 - Free shipp",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 59.99
+   }
+  ]
+ },
+ "788dd8ba7efa": {
+  "title": "Soundcore Anker Rave Neo 2 80W Portable Bluetooth Speaker w/ IPX7 & PartyCast 2.0 $84.99 +",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 84.99
+   }
+  ]
+ },
+ "0edf12b52f96": {
+  "title": "Bestier Upholstered Full Bed Frame with Wingback Headboard and Wood Slats (Taupe) $99.99 +",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 99.99
+   }
+  ]
+ },
+ "d83b6a4357c2": {
+  "title": "Shop-Vac 12-Gallon 6 HP Stainless Steel Wet/Dry Vacuum w/ Accessories $79.98 + Free Shippi",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 79.98
+   }
+  ]
+ },
+ "4cd45c6d8ee6": {
+  "title": "Select Accts: Nutricost Micronized Creatine Monohydrate Powder: 500g $12.10, 1kg $23.60 w/",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 12.1
+   }
+  ]
+ },
+ "59404bb73b49": {
+  "title": "MIXXIDEA Double Chamber Cedar Wood Outdoor Bat House (11\" x 3.5\" x 15\", Black) $13.50",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 13.5
+   }
+  ]
+ },
+ "eb6f0579ba0d": {
+  "title": "Tavaleu Women's Knit Thermal Touchscreen Gloves (various) $4",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 4.0
+   }
+  ]
+ },
+ "778d4f4796ab": {
+  "title": "80-Ct AmazonFresh Go For the Bold Coffee K-Cups (Dark Roast) $23.20 w/ S&S",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 23.2
+   }
+  ]
+ },
+ "c663709434d8": {
+  "title": "Metallica: The Black Album Remastered (Audio CD w/ AutoRip MP3) $5",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 5.0
+   }
+  ]
+ },
+ "a95207636dff": {
+  "title": "89-Pc LE PAON Portable Sewing Kit (Black) $3.50",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 3.5
+   }
+  ]
+ },
+ "2370e98863f7": {
+  "title": "G Gradual Men's Jogger Sweatpants w/ 3 Zipper Pockets (Various) $15",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 15.0
+   }
+  ]
+ },
+ "0cd389929bc9": {
+  "title": "Phomemo D30 Bluetooth Mini Thermal Label Maker Printer (Green) $7",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 7.0
+   }
+  ]
+ },
+ "300bac307397": {
+  "title": "2-Pk 28-Oz L'Oreal Paris Elvive Total Repair 5 Damage Reversing Conditioner $10.45 w/ S&S",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 10.45
+   }
+  ]
+ },
+ "efc92f0f8626": {
+  "title": "Leapstride Women's Wide-Leg Baggy Lounge Sweatpants w/ Pockets (Light Khaki) $13",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 13.0
+   }
+  ]
+ },
+ "87482ccaccee": {
+  "title": "CELOX 9.5\" V-Shaped Grout Cleaning Brush w/ 37\"\u201354\" Adjustable Handle (Various) $7.90",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 7.9
+   }
+  ]
+ },
+ "eb4e1f1ec39e": {
+  "title": "HotLive 12\" x 19\"Pet Feeding Mat  $3.99 at Amazon",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 3.99
+   }
+  ]
+ },
+ "73ec929027dd": {
+  "title": "11-Piece Dremel EZ Lock Cutting Accessory Kit  $16 at Amazon",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 16.0
+   }
+  ]
+ },
+ "78a60ba137fa": {
+  "title": "Energizer 400-Lumen Industrial Headlamp  $6.22 at Amazon",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 6.22
+   }
+  ]
+ },
+ "1bb297baa9e6": {
+  "title": "CeraVe 2 In 1 Hydrating Anti Dandruff Shampoo And Conditioner Set  $5.69 at Amazon",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 5.69
+   }
+  ]
+ },
+ "c299b6488e87": {
+  "title": "8oz Neutrogena Liquid Gentle Foaming Face Wash  $3.83 at Amazon",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 3.83
+   }
+  ]
+ },
+ "9480001a2cc3": {
+  "title": "Minimalist Hair Density Serum 18% Hair Growth Serum (1.01 oz)  $8.82 at Amazon",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 8.82
+   }
+  ]
+ },
+ "a0d3b50673cb": {
+  "title": "Annie's Yummy Bunnies & Cheddar Mac & Cheese (6 oz)  $1.51 at Amazon",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 1.51
+   }
+  ]
+ },
+ "e5b2da3f4344": {
+  "title": "FUNNIR Snail Mucin 96% Essence Hydrating Serum (3.38 oz)  $6.99 at Amazon",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 6.99
+   }
+  ]
+ },
+ "2641fca7a453": {
+  "title": "24oz Contigo DualSip Vacuum-Insulated Stainless Steel Water Bottle  $15 at Amazon",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 15.0
+   }
+  ]
+ },
+ "13cafb147895": {
+  "title": "Degree Original Shower Clean Antiperspirant Deodorant (2.6 oz)  $1.99 at Amazon",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 1.99
+   }
+  ]
+ },
+ "d8c87ccaa3cd": {
+  "title": "Amazon Essentials Men's Slim-Fit Short-Sleeve Two-Pocket Utility Shirt  $6.99 at Sport.woo",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 6.99
+   }
+  ]
+ },
+ "a9237033791b": {
+  "title": "Amazon Basics Men's Washed Duck Sherpa-Lined Hoodie  $20 at Sport.woot!",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 20.0
+   }
+  ]
+ },
+ "1a4a77a7104e": {
+  "title": "Domino's Pizza - 2 Medium Pizzas with Two 16-Pc Parmesan or Cinnamon Bread Bites $19.99",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 19.99
+   }
+  ]
+ },
+ "30b4e3742fc8": {
+  "title": "Woot - Dickies Men's Regular Straight Stretch Twill Cargo Pant $14.99",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 14.99
+   }
+  ]
+ },
+ "0453a0135023": {
+  "title": "Woot - Amazon Basics Men's Washed Duck Sherpa-Lined Hoodie $19.99",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 19.99
+   }
+  ]
+ },
+ "b90be4e33435": {
+  "title": "Zulily - Adidas Women's Runfalcon 5 Running Shoes (Various Colors) $23.99",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 23.99
+   }
+  ]
+ },
+ "cbec9827f7ca": {
+  "title": "Walgreens - Walgreens Ultra Soft Super Premium Bath Tissue, 6-Pack (18 Rolls) $3.15",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 3.15
+   }
+  ]
+ },
+ "f81975754705": {
+  "title": "Woot - Amazon Essentials Men's Stretch Canvas Double Knee Utility Pant $7.99",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 7.99
+   }
+  ]
+ },
+ "fcf2ad7e536b": {
+  "title": "Amazon - Melissa & Doug Fridge Food Wooden Play Food Set, 9-Piece $17.39",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 17.39
+   }
+  ]
+ },
+ "09dcd134d663": {
+  "title": "Woot - Dickies Men's Original 874 Work Pants (Various Sizes & Colors) $11.99",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 11.99
+   }
+  ]
+ },
+ "6da415b139a9": {
+  "title": "Amazon - Roland Foods Skinless & Boneless Sardines in Olive Oil, 4.4 oz $2.68",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 2.68
+   }
+  ]
+ },
+ "ff7d05cf77f0": {
+  "title": "Amazon - Badia Herbs De Provence Seasoning, French Blend, 1.5 oz $4.63",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 4.63
+   }
+  ]
+ },
+ "09729fef89a4": {
+  "title": "Amazon - HERHOTER Galaxy Star Projector with Remote & Timer $18.18",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 18.18
+   }
+  ]
+ },
+ "dacbc1e5b3e5": {
+  "title": "Amazon - Russell Athletic Men's Pullover Hoodie (Various Sizes & Colors) $9.98",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 9.98
+   }
+  ]
+ },
+ "6fdb391c1b2c": {
+  "title": "Zulily - Adidas Women's Galaxy 7 Running Shoes (Cloud White/Zero Metallic/Core Black) $23.",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 23.99
+   }
+  ]
+ },
+ "5652a8f5dc5f": {
+  "title": "Woot - Amazon Essentials Men's Slim-Fit Short-Sleeve Two-Pocket Utility Shirt (Various Siz",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 6.99
+   }
+  ]
+ },
+ "4a8f52e6e117": {
+  "title": "Walgreens - Walgreens Disinfecting Spray, 12.5 oz (Linen Blossom, Compare to Lysol) $3.15",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 3.15
+   }
+  ]
+ },
+ "dd0ff120f1f4": {
+  "title": "Amazon - IVANKY 6.6' 80Gbps 16K DisplayPort 2.1 Cable $7.49",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 7.49
+   }
+  ]
+ },
+ "c7e26d178db4": {
+  "title": "Amazon - NUTTYBASH Valentine's Day Balloon Garland Arch Kit $4.99",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 4.99
+   }
+  ]
+ },
+ "0cb27ffcd3f7": {
+  "title": "Amazon - Schwer Latex Coated Waterproof Winter Work Gloves 2-Pair, Large $7.59",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 7.59
+   }
+  ]
+ },
+ "fdbfada0f63f": {
+  "title": "Amazon - Wormwood Black Walnut Drops with L-Glutamine 2-Pack $9.23",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 9.23
+   }
+  ]
+ },
+ "0298e031a884": {
+  "title": "Amazon - Dr. Melaxin Calcium Collagen Multi Balm Stick for Eye, Neck & Face, 0.31 oz $10.8",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 10.83
+   }
+  ]
+ },
+ "20347a5af1fb": {
+  "title": "Amazon - Firgi 40-Oz Silicone Microwave Steamer Pot with Lid $19.59",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 19.59
+   }
+  ]
+ },
+ "c4264ec31e2f": {
+  "title": "Amazon - Lukaree Wormwood Black Walnut Soursop Drops with L-Glutamine, 2 fl oz $6.84",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 6.84
+   }
+  ]
+ },
+ "61c30ca1c279": {
+  "title": "Amazon - YeewayVeh 2-in-1 Car Windshield Ice Scraper with Deicer Spray Bottle $4.50",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 4.5
+   }
+  ]
+ },
+ "5934929b71f3": {
+  "title": "Amazon - TreasureMax Stretchy Nylon Sport Soft Band for Apple Watch with Magnetic Clasp $4",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 4.99
+   }
+  ]
+ },
+ "cd4ef18e2f33": {
+  "title": "Amazon - Gihen Heavy Oil Cleaner Stain Multi-Purpose Cleaner 17.6 oz $14.99",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 14.99
+   }
+  ]
+ },
+ "2dfb601f075b": {
+  "title": "Amazon - 5-Piece DIYtoolifz 1/8\" NPT Grease Gun Accessory Kit with Quick-Release Coupler $",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 9.93
+   }
+  ]
+ },
+ "007a6b526d39": {
+  "title": "Amazon - AMOAMI 17\"x30\" Chenille Indoor Door Mat $8.99",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 8.99
+   }
+  ]
+ },
+ "e263b7e65974": {
+  "title": "Amazon - GetD AI Smart Glasses with Real-Time Translation, Open-Ear Audio & Bluetooth (Tra",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 18.9
+   }
+  ]
+ },
+ "7de7c1a56f2a": {
+  "title": "Amazon - SuperNaNa Magnetic Silicone Sport Band for Apple Watch (Starlight) $4.59",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 4.59
+   }
+  ]
+ },
+ "d9ff4e6e537c": {
+  "title": "Amazon - furid Men's Full-Grain Leather RFID Slim Pop-Up Card Wallet with ID Window & Mone",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 14.99
+   }
+  ]
+ },
+ "162820c7596b": {
+  "title": "Amazon - VIENON 7-in-1 USB-C Hub with 4K HDMI, 100W PD, and SD/TF Card Reader $4.94",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 4.94
+   }
+  ]
+ },
+ "caf7e4c2957c": {
+  "title": "Amazon - Hallmark Jurassic World Rebirth Mosasaurs $2.74",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 2.74
+   }
+  ]
+ },
+ "51cbf4232850": {
+  "title": "Amazon - Quest Frosted Protein Cookies (Chocolate Cake), 16-Count $10.24",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 10.24
+   }
+  ]
+ },
+ "69e4c2b501cc": {
+  "title": "Amazon - SeasonBliss Reusable Christmas Gift Bags with Handles, 8-Pack $6.99",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 6.99
+   }
+  ]
+ },
+ "5a8d2b5f5f98": {
+  "title": "Women\u2019s Woolrich Shacket Just $7.81 on SamsClub.com (Reg. $19)",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 7.81
+   }
+  ]
+ },
+ "202ca0418f68": {
+  "title": "Makeup Powder Puffs 12-Pack Only $2.99 Shipped on Amazon (Reg. $7)",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 2.99
+   }
+  ]
+ },
+ "e831538825c5": {
+  "title": "Kraft Seasoned Parmesan Cheese Shaker Bottles Just $1.77 after Walmart Cash",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 1.77
+   }
+  ]
+ },
+ "6dabb30921de": {
+  "title": "Amazon Has The Cutest Maternity Dress for ONLY $7 (Reg. $15)",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 7.0
+   }
+  ]
+ },
+ "aeb4ead7de47": {
+  "title": "Women\u2019s Top & Shorts Sets Just $9.99 on Amazon",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 9.99
+   }
+  ]
+ },
+ "7d0088358288": {
+  "title": "Giant Tic Tac Box w/ 60 Mini Boxes Only $19 Shipped on Amazon (Just 32\u00a2 Per Pack!)",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 19.0
+   }
+  ]
+ },
+ "2691e935d1bf": {
+  "title": "Got a TonieBox for Christmas? You Need This Under $10 Magnetic Shelf!",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 10.0
+   }
+  ]
+ },
+ "0d39f8f0c5b5": {
+  "title": "Hurry! Victoria\u2019s Secret Underwear Just $1 (Reg. $15)",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 1.0
+   }
+  ]
+ },
+ "b6042dfe42f4": {
+  "title": "5,000-Piece Bracelet Making Kit Only $4.99 on Amazon",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 4.99
+   }
+  ]
+ },
+ "c097bf108ddf": {
+  "title": "Women\u2019s Long Sleeve Top Only $6.99 on Amazon",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 6.99
+   }
+  ]
+ },
+ "ee423e108cfd": {
+  "title": "Airborne Immune Support Tablets 30-Count Only $7 Shipped on Amazon (Reg. $24)",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 7.0
+   }
+  ]
+ },
+ "7460b640ea93": {
+  "title": "Women\u2019s Striped Sweatshirts from $9.99 on Amazon (Reg. $25)",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 9.99
+   }
+  ]
+ },
+ "722e6dbcff9d": {
+  "title": "Hallmark Christmas Ornaments from $1.99 on Walmart.com (WILL SELL OUT!)",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 1.99
+   }
+  ]
+ },
+ "4ec7177faf61": {
+  "title": "Mary Ruth\u2019s Organics Elderberry Syrup Just $10 Shipped on Amazon \u2013 Helps Boosts Immunity!",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 10.0
+   }
+  ]
+ },
+ "05f8f1eeff5b": {
+  "title": "Amazon Basic Care Cold & Flu Medicine from $3 Shipped",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 3.0
+   }
+  ]
+ },
+ "435c5a19ac0a": {
+  "title": "Great Clips $9.99 Haircut Coupon for Kids & Adults!",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 9.99
+   }
+  ]
+ },
+ "5de5a0831611": {
+  "title": "OLLY Bright Body Scrub Only $2 Shipped on Amazon (Reg. $10)",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 2.0
+   }
+  ]
+ },
+ "071ac849dd04": {
+  "title": "NEW All In Motion Mini Bag Charms, Totes, Duffels, & More from $6 on Target.com",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 6.0
+   }
+  ]
+ },
+ "b73325425d5c": {
+  "title": "Nostalgic Find! Star Wars VHS Boxed Throw Blankets Just $19.98 at Sam\u2019s Club!",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 19.98
+   }
+  ]
+ },
+ "deee4db08b59": {
+  "title": "Victorias Secret Cotton Lace-Trim Thong Panties 5 Pack for $14.99",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 14.99
+   }
+  ]
+ },
+ "ad408386794b": {
+  "title": "Wandering Nature Tote Bag for $12.81",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 12.81
+   }
+  ]
+ },
+ "80633a5fbc59": {
+  "title": "Ionic Hair Dryer, 2100W Professional Blow Dryer, Negative Ion Technolog Drying with 3 Heat",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 21.89
+   }
+  ]
+ },
+ "3868bc853f37": {
+  "title": "$3.15 Walgreens Pick up at $10:Walgreens Ultra Soft or STRONG .Super Premium Bath Tissue. ",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 3.15
+   }
+  ]
+ },
+ "d42b9a5f34d6": {
+  "title": "Domino's: 2 Medium Pizzas, 2x 16-Pc Parmesan or Cinnamon Bread Bites $19.99 (Valid for Del",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 19.99
+   }
+  ]
+ },
+ "d09964b8b332": {
+  "title": "LIVE Sunday 1/3 Pick Up Walgreens Scott Paper Towels or Toilet Paper at links, 4/$13.50 or",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 13.5
+   }
+  ]
+ },
+ "e73f43da31e7": {
+  "title": "Live Sunday 1/3: $1.99 Walgreens Pick Up Select Arm and Hammer Laundry Liquid, PODS or Sce",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 1.99
+   }
+  ]
+ },
+ "795535c8f72a": {
+  "title": "HERHOTER Galaxy Star Projector with Remote & Timer \u2013 $18.18",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 18.18
+   }
+  ]
+ },
+ "40144ca5ffb7": {
+  "title": "$7.50: Funko Animation: Netflix Kpop Demon Hunters (Mira or Zoey)",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 7.5
+   }
+  ]
+ },
+ "fff4b211ff93": {
+  "title": "5000mAh and 10000mAh Portable Power Bank with Built in 3 Cables and AC Plug w/ Promo Code ",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 15.99
+   }
+  ]
+ },
+ "84f092a41e21": {
+  "title": "Hotmoon Seran Portable Sound Machine - $12.99 after coupon",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 12.99
+   }
+  ]
+ },
+ "a4a56d2a2eae": {
+  "title": "$21.99* | 40oz CamelBak Chute Mag Vacuum Insulated Stainless Steel Water Bottle (Black) at",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 21.99
+   }
+  ]
+ },
+ "90de429e9ca5": {
+  "title": "Gihen Heavy Oil Cleaner Stain - Effective Multi-Purpose Cleaner 17.6 oz - $14.99 AC",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 14.99
+   }
+  ]
+ },
+ "f6055189016f": {
+  "title": "Area Rugs for Entry, Non-Slip Washable Moroccan Style Rug Indoor Carpet. $24.99",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 24.99
+   }
+  ]
+ },
+ "9461095d2629": {
+  "title": "Samsung 49in Odyssey OLED G9 for $745.99 Shipped",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 745.99
+   }
+  ]
+ },
+ "f92ef1207f58": {
+  "title": "Micro Center (In-Store) : Apple MacBook Pro M5 MAX 16-inch PROLED XDR Touch, 64GB RAM, 2TB",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 4999.0
+   }
+  ]
+ },
+ "8afddaa83e0f": {
+  "title": "$20.77: Klein Tools 56331 50-Foot x 1/8-Inch Steel Electrical Fish Tape",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 20.77
+   }
+  ]
+ },
+ "036cab0bbe57": {
+  "title": "Roundtrip Airfare: New York, NY (JFK) to Punta Cana, Dominican Republic (PUJ) from $266 (T",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 266.0
+   }
+  ]
+ },
+ "ca6c1f8c567a": {
+  "title": "3-Month Xbox Game Pass Ultimate Membership (Email Delivery) $52.60",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 52.6
+   }
+  ]
+ },
+ "3b2b18493ea7": {
+  "title": "ECOVACS WINBOT W2S OMNI Window Cleaning Robot w/ Portable OMNI Station  $379 at Amazon",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 379.0
+   }
+  ]
+ },
+ "4d817b926f24": {
+  "title": "Pudolla Men's Softshell Hooded Jacket  $32 at Amazon",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 32.0
+   }
+  ]
+ },
+ "b68e80deac7a": {
+  "title": "6-Pack Sterilite 27 Gal Industrial Totes  $48 at Walmart",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 48.0
+   }
+  ]
+ },
+ "758ae8837e2e": {
+  "title": "RIDGE WASHER 16\" Undercarriage Pressure Washer Attachment  $27 at Amazon",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 27.0
+   }
+  ]
+ },
+ "82d9b4ae2194": {
+  "title": "STANLEY 4.2-qt All Day Mini Lunch Box  $27 at Amazon",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 27.0
+   }
+  ]
+ },
+ "5720c9af295d": {
+  "title": "At least $100 off Winter Sale Deals  at Amazon",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 100.0
+   }
+  ]
+ },
+ "e35353413583": {
+  "title": "10.25\" LAMTTO Portable Wireless Apple CarPlay & Android Auto In-Cell Touchscreen Display  ",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 70.0
+   }
+  ]
+ },
+ "12a4851df78a": {
+  "title": "Ainfox Collapsible 11'x11' Backyard Gazebo  $80 at Walmart",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 80.0
+   }
+  ]
+ },
+ "f3794e3c3915": {
+  "title": "Candy in Bulk - Hershey's Zero Sugar Milk Chocolate Snack Size Bulk 5lb $26.00",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 26.0
+   }
+  ]
+ },
+ "17dfaa7e6a03": {
+  "title": "Zappos - Birkenstock Men's Arizona EVA Waterproof Slide Sandals (Silver) $29.50",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 29.5
+   }
+  ]
+ },
+ "a85015dda0ee": {
+  "title": "Sierra Trading Post - Thorogood 11\" Chestnut Genesis Series Waterproof Leather Work Boots ",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 99.99
+   }
+  ]
+ },
+ "b53bd2e568fe": {
+  "title": "Scheels - HOKA Men's Arahi 8 Road Running Shoes (Alabaster/Birch) $97.50",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 97.5
+   }
+  ]
+ },
+ "d94cb89ca6ee": {
+  "title": "Amazon - Garmin HRM 600 Premium Heart Rate Monitor Chest Strap (XS-S) $129.99",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 129.99
+   }
+  ]
+ },
+ "ddc75b8ea106": {
+  "title": "Boscovs - Tommy Hilfiger Women's Short Packable Puffer Jacket (4 Colors) $29.99",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 29.99
+   }
+  ]
+ },
+ "ec2ceb9e9016": {
+  "title": "Amazon - Snow Toys for Kids Set $26.99",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 26.99
+   }
+  ]
+ },
+ "7de1c6274161": {
+  "title": "Woot - Milwaukee M18 6-Pack Sequential Charger $99.99",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 99.99
+   }
+  ]
+ },
+ "f576c9f276d4": {
+  "title": "Shoe Carnival - Brooks Men's Ghost 17 Running Shoes $60.00",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 60.0
+   }
+  ]
+ },
+ "3f34634159bf": {
+  "title": "Amazon - JUOIFIP Unisex App-Controlled Rechargeable Heated Socks (Black) $29.99",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 29.99
+   }
+  ]
+ },
+ "4233ea8f38ae": {
+  "title": "Amazon - 12-Pack Brightever Outdoor Solar LED Post Cap Lights $25.00",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 25.0
+   }
+  ]
+ },
+ "f034613f7e2f": {
+  "title": "Amazon - MANSPOT GearShift 4-in-1 Rechargeable Wet/Dry Foil Shaver & Trimmer $26.99",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 26.99
+   }
+  ]
+ },
+ "320da42ae775": {
+  "title": "Shark CryoGlow LED Face Mask Just $262 Shipped (Regularly $350) \u2013 Use Your HSA/FSA Funds!",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 262.0
+   }
+  ]
+ },
+ "455691cf9ac3": {
+  "title": "lululemon Pullovers & Crewnecks from $64 Shipped (Reg. $128)",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 64.0
+   }
+  ]
+ },
+ "4eb60e60e402": {
+  "title": "TWO Bounty Paper Towel Triple Roll 8-Packs Only $41.98 Shipped on Amazon",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 41.98
+   }
+  ]
+ },
+ "8762b609845c": {
+  "title": "HOT! Shark FlexStyle 4-in-1 Air Styler Just $127.49 Shipped (Reg. $300)",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 127.49
+   }
+  ]
+ },
+ "6eea280263a6": {
+  "title": "Wolfbox Dual Starvis 2 IMX675 Dash Camera for $139.99 Shipped",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 139.99
+   }
+  ]
+ },
+ "a464f77bc86b": {
+  "title": "UGreen Nexode 6-Port 200W GaN Charging Station for $59.99 Shipped",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 59.99
+   }
+  ]
+ },
+ "067a105fd4c5": {
+  "title": "Creality Space Pi V2 Filament Dryer3D Printer Filament Dryer Box for $45.30 Shipped",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 45.3
+   }
+  ]
+ },
+ "2a8566c9fbdb": {
+  "title": "Shark FlexStyle 4-in-1 Air Styler & Hair Dryer Build Your Own $127",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 127.0
+   }
+  ]
+ },
+ "c5a2eaf43590": {
+  "title": "Round Trip Burbank CA - Oahu Hawaii or Vice Versa $264 Airfares on American or United Airl",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 264.0
+   }
+  ]
+ },
+ "b86f7598b67f": {
+  "title": "Large Digital Wall Clock - Network Auto-Synced, Shows Weather, Indoor/Outdoor Temp Humidit",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 36.98
+   }
+  ]
+ },
+ "84ef95270042": {
+  "title": "Ka'Chava Chocolate or Coconut Acai 4.16 lbs $60",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 60.0
+   }
+  ]
+ },
+ "7f9daf1174a7": {
+  "title": "Ultimate Ears Boom 4 Portable Bluetooth Speaker, Waterproof - Red Or Lilac~$99.99 @ Amazon",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 99.99
+   }
+  ]
+ },
+ "5d5a099fe152": {
+  "title": "Canon PIXMA TS6520 Wireless Color Inkjet Printer, 1.42\" OLED Display, White | Print, Scan,",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 79.0
+   }
+  ]
+ },
+ "2548e376bdba": {
+  "title": "AstroAI Tire Inflator for Car 12V/Home 110V, DC/AC Dual Power Portable Air Compressor, 150",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 39.99
+   }
+  ]
+ },
+ "56118242ab7f": {
+  "title": "Milwaukee M18 XC 5.0Ah Battery & Charger Starter Kit (48-59-1850) $67.89",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 67.89
+   }
+  ]
+ },
+ "0550bdb134bb": {
+  "title": "DEWALT 20V MAX 5-Tool Combo Kit w/ Drill, Impact Driver, Recip Saw, Circ Saw & Multi-Tool ",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 349.0
+   }
+  ]
+ },
+ "36c76b3fab92": {
+  "title": "BONTEC Rolling TV Stand for 23-65 Inch TVs up to 88lbs  $39.99",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 39.99
+   }
+  ]
+ },
+ "6211a518ec0b": {
+  "title": "Milwauke M18 FUEL 18V Lithium-Ion Brushless Cordless SAWZALL Reciprocating Saw Kit w/ 5. 0",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 249.0
+   }
+  ]
+ },
+ "5f821e2a10ec": {
+  "title": "Polaroid Now Gen3 I-Type Instant Camera (Pok\u00e9mon Edition, Camera Only) $89.99",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 89.99
+   }
+  ]
+ },
+ "42d638217262": {
+  "title": "Cordless Vacuum Cleaner, 650W 60KPa 65Mins Stick Vacuum with Green LED Lights, Self-Standi",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 68.89
+   }
+  ]
+ },
+ "e8f78341b3a8": {
+  "title": "Cordless Vacuum Cleaner, 650W 55KPA 70Min(Eco) with Extra Mattress Cleaning Tool, Stick Va",
+  "points": [
+   {
+    "at": "2026-12-30T21:59:56.296015+00:00",
+    "price": 89.99
    }
   ]
  }
