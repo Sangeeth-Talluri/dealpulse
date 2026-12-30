@@ -1,5 +1,5 @@
+🔥 Deal Score 99: Up to 70% Off Columbia Fleece Jackets + Free Shipping | Styles from $12.50 Shipped — $12.5 at See deal (via Hip2Save) https://hip2save.com/deals/columbia-fleece-jacket/ #deals
 🔥 Deal Score 99: Up to 50% Off Target Clearance Event | Bags, Clothing & More from $4.99 — $4.99 at Target (via Hip2Save) https://hip2save.com/deals/target-clearance/ #deals
 🔥 Deal Score 99: Up to 80% Off Aerie Clearance Clothing | Styles from $6! — $6.0 at See deal (via Hip2Save) https://hip2save.com/deals/aerie-clearance/ #deals
 🔥 Deal Score 99: Up to 80% Off Walmart Avia Women’s Clothing | Clearance Styles from $3 — $3.0 at Walmart (via Hip2Save) https://hip2save.com/deals/walmart-avia-clothing/ #deals
 🔥 Deal Score 99: ULTA Clearance Finds Up to 75% Off! Makeup Deals Starting at Just $2 — $2.0 at Ulta (via Hip2Save) https://hip2save.com/deals/ulta-sale/ #deals
-🔥 Deal Score 99: Nike Men's or Women's Volleyball, Wrestling or Boxing Shoes additional 60% Off: Fury Wrestling Shoes $18, Zoom HyperAce 2 Volleyball Shoes $28, More + Free shipping on $52 — $18.0 at Nike (via Slickdeals search: Phones) https://slickdeals.net/f/20606307-nike-men-s-or-women-s-volleyball-wrestling-or-boxing-shoes-additional-60-off-fury-wrestling-shoes-18-zoom-hyperace-2-volleyball-shoes-28-more-free-shipping-on-52?utm_source=rss&utm_content=def&utm_medium=RSS2 #deals
