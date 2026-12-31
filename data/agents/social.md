@@ -1,5 +1,5 @@
 🔥 Deal Score 99: Up to 70% Off Columbia Fleece Jackets + Free Shipping | Styles from $12.50 Shipped — $12.5 at See deal (via Hip2Save) https://hip2save.com/deals/columbia-fleece-jacket/ #deals
-🔥 Deal Score 99: Up to 50% Off Target Clearance Event | Bags, Clothing & More from $4.99 — $4.99 at Target (via Hip2Save) https://hip2save.com/deals/target-clearance/ #deals
-🔥 Deal Score 99: Up to 80% Off Aerie Clearance Clothing | Styles from $6! — $6.0 at See deal (via Hip2Save) https://hip2save.com/deals/aerie-clearance/ #deals
-🔥 Deal Score 99: Up to 80% Off Walmart Avia Women’s Clothing | Clearance Styles from $3 — $3.0 at Walmart (via Hip2Save) https://hip2save.com/deals/walmart-avia-clothing/ #deals
-🔥 Deal Score 99: ULTA Clearance Finds Up to 75% Off! Makeup Deals Starting at Just $2 — $2.0 at Ulta (via Hip2Save) https://hip2save.com/deals/ulta-sale/ #deals
+🔥 Deal Score 94: Up to 80% Off Wayfair End of Year Clearance Sale + Free Shipping | See Our Top Picks! — $None at Wayfair (via Hip2Save) https://hip2save.com/deals/wayfair-clearance/ #deals
+🔥 Deal Score 92: Up to 50% Off lululemon Shoes + Free Shipping = Styles from $29 Shipped — $29.0 at See deal (via Hip2Save) https://hip2save.com/deals/lululemon-shoes/ #deals
+🔥 Deal Score 92: Up to 70% Off: Sweetwater Year End Clearance — $None at See deal (via Slickdeals search: Electronics) https://slickdeals.net/f/20606937-up-to-70-off-sweetwater-year-end-clearance?utm_source=rss&utm_content=def&utm_medium=RSS2 #deals
+🔥 Deal Score 87: Up to 40% Off Brooks Running Shoes + Free Shipping for Prime Members — $None at Amazon (via Hip2Save) https://hip2save.com/deals/brooks-running-shoes/ #deals
