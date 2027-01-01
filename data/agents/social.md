@@ -1,5 +1,5 @@
 🔥 Deal Score 99: Up to 70% Off Sam’s Club Christmas Clearance | Sweet Treats Start at $4.78 — $4.78 at See deal (via Hip2Save) https://hip2save.com/deals/sams-club-christmas/ #deals
 🔥 Deal Score 99: Up to 50% Off Target Clearance Event | Home Goods, Clothing & More from $3.50 — $3.5 at Target (via Hip2Save) https://hip2save.com/deals/target-clearance/ #deals
 🔥 Deal Score 99: Up to 85% Off GAP Factory Clearance | Clothing from $1.99 — $1.99 at Gap (via Hip2Save) https://hip2save.com/deals/gap-factory-promo-code/ #deals
-🔥 Deal Score 99: Up to 70% Off Columbia Fleece Jackets + Free Shipping | Styles from $12.50 Shipped — $12.5 at See deal (via Hip2Save) https://hip2save.com/deals/columbia-fleece-jacket/ #deals
-🔥 Deal Score 99: Up to 75% Off Old Navy Clearance | Styles from $2 — $2.0 at Old Navy (via Hip2Save) https://hip2save.com/deals/old-navy-clearance/ #deals
+🔥 Deal Score 95: Last Chance: Up to 55% Off UGG Slippers, Boots & Shoes + FREE Shipping — $None at See deal (via Hip2Save) https://hip2save.com/deals/ugg-boots/ #deals
+🔥 Deal Score 95: Up to 70% Off adidas Shoes + Free Shipping | Styles from $30 Shipped — $30.0 at Adidas (via Hip2Save) https://hip2save.com/deals/adidas-sale/ #deals
