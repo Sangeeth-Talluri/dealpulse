@@ -1,5 +1,5 @@
 🔥 Deal Score 99: Up to 70% Off Sam’s Club Christmas Clearance | Sweet Treats Start at $4.78 — $4.78 at See deal (via Hip2Save) https://hip2save.com/deals/sams-club-christmas/ #deals
 🔥 Deal Score 99: Up to 50% Off Target Clearance Event | Home Goods, Clothing & More from $3.50 — $3.5 at Target (via Hip2Save) https://hip2save.com/deals/target-clearance/ #deals
-🔥 Deal Score 99: Up to 85% Off GAP Factory Clearance | Clothing from $1.99 — $1.99 at Gap (via Hip2Save) https://hip2save.com/deals/gap-factory-promo-code/ #deals
-🔥 Deal Score 95: Last Chance: Up to 55% Off UGG Slippers, Boots & Shoes + FREE Shipping — $None at See deal (via Hip2Save) https://hip2save.com/deals/ugg-boots/ #deals
-🔥 Deal Score 95: Up to 70% Off adidas Shoes + Free Shipping | Styles from $30 Shipped — $30.0 at Adidas (via Hip2Save) https://hip2save.com/deals/adidas-sale/ #deals
+🔥 Deal Score 95: Up to 50% Off lululemon Shoes + Free Shipping = Styles from $29 Shipped — $29.0 at See deal (via Hip2Save) https://hip2save.com/deals/lululemon-shoes/ #deals
+🔥 Deal Score 95: Up to 80% Off Wayfair End of Year Clearance Sale + Free Shipping | See Our Top Picks! — $None at Wayfair (via Hip2Save) https://hip2save.com/deals/wayfair-clearance/ #deals
+🔥 Deal Score 95: RUN! Up to 65% Off lululemon Pants + Free Shipping — $None at See deal (via Hip2Save) https://hip2save.com/deals/lululemon-pants/ #deals
